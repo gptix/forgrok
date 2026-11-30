@@ -12,9 +12,11 @@
 #+DESCRIPTION: How Emacs on the T470s (Omarchy) was brought far enough to finalize org-roam nodes into ~/local-side and commit them locally.
 
 * Purpose
-Make Emacs on the ThinkPad T470s (hostname omarchy, user gptix) useful for Tsuioku the same way it is on the X230: Magit for the local-side repo, and C-c n F to place a draft node, attach a file-level ID, update org-roam, and commit without pushing.
+Make Emacs on the ThinkPad T470s (hostname omarchy at the time; st-pancras-station since 2026-11-29; user gptix) useful for Tsuioku the same way it is on the X230: Magit for the local-side repo, and C-c n F to place a draft node, attach a file-level ID, update org-roam, and commit without pushing.
 
 X230 remains the canonical knowledge-base host. The T470s holds a working copy at ~/local-side (first rsync 2026-09-14). This node records the Emacs slice of that cutover, not a claim that the T470s is now authoritative.
+
+Update 2026-11-29: the T470s became the canonical working copy on 2026-09-17 (see STATUS.md and TsuiokuTwoMachineSync); the X230 now holds a clone.
 
 * What we found on the T470s
 - Live init file: /home/gptix/.config/emacs/init.el (XDG). No ~/.emacs or ~/.emacs.d/init.el shadowing it.
@@ -62,6 +64,6 @@ The helper deletes from the top of the buffer through the sentinel line.
 C-c n F commits locally and does not push. Push is a separate Magit step.
 
 * Open
-- Decide when the T470s copy becomes canonical; until then pull on X230 before overlapping edits
+- DONE 2026-09-17: T470s copy became canonical; X230 holds a clone
 - Port remaining X230 init slices only as needed (gptel, theme, recentf, SLY)
 - Do not treat this node as a STATUS.md replacement; pulse STATUS when the high-level dashboard should change
