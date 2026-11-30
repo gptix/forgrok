@@ -6,7 +6,7 @@
 #+AUTHOR: George Taylor + Grok
 #+CATEGORY: 02-infrastructure
 #+CREATED: [2026-09-08 Tue 20:45]
-#+LAST_MODIFIED: [2026-09-08 Tue 20:45]
+#+LAST_MODIFIED: [2026-11-29 Sun 20:46]
 #+TITLE: ThinkPad T470s — Incoming Daily Driver
 #+NODE-NAME: ThinkpadT470s
 #+FILETAGS: :hardware:thinkpad:t470s:omarchy:inventory:
@@ -23,6 +23,7 @@ Incoming daily driver. Canonical Tsuioku working copy remains X230 =~/local-side
 | Family | 20HF / 20HG |
 | Acquired | [2026-09-08 Tue] |
 | Role vs X230 | Gradual replacement workstation |
+| Hostname | st-pancras-station (pretty name "St Pancras Station"; changed from omarchy on 2026-11-28/29; Tailscale device name still omarchy) |
 
 * Current software
 - OS: Omarchy 3.0.2 (installed first)
@@ -36,7 +37,7 @@ Incoming daily driver. Canonical Tsuioku working copy remains X230 =~/local-side
 - Raw capture: [[file:../../06-raw/T470s-barcode-and-speakers.html][T470s-barcode-and-speakers.html]]
 
 * Specs still to collect on-box
-CPU, RAM, SSD / M.2, display, hostname, MAC, BIOS version, exact battery wear readings. Do not copy generic T470s tables as as-built.
+CPU, RAM, SSD / M.2, display, MAC, BIOS version, exact battery wear readings. Hostname collected 2026-11-28/29: st-pancras-station (pretty name "St Pancras Station"; formerly omarchy; Tailscale device name still omarchy). Do not copy generic T470s tables as as-built.
 
 * Fleet
 Also listed in [[file:joji-hardware-inventory.org][joji-hardware-inventory.org]].

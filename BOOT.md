@@ -18,7 +18,7 @@ Use `08-skills/InspectGitHubState.org` for any later claim about what is or is n
 
 - Operator: George Taylor (Marietta / Cobb County, GA)
 - Knowledge base: Tsuioku, remote mirror `gptix/forgrok`
-- **Canonical working copy:** ThinkPad T470s 20HF-0066US (hostname `omarchy`, user `gptix`, Omarchy 4.0.3) at `~/local-side/`
+- **Canonical working copy:** ThinkPad T470s 20HF-0066US (hostname `st-pancras-station`, pretty name "St Pancras Station", user `gptix`, Omarchy 4.0.3) at `~/local-side/`
 - **Second working copy:** ThinkPad X230 (`gt-thinkpad-x230`, user `gt`) at `~/local-side/` — pull from `github-side` before editing
 - Sync hub: GitHub `main` via remote name `github-side` (`https://github.com/gptix/forgrok.git`)
 - Grok Bot team: **Gregorio** (CEO, coordinates the team); **Lisbet the Librarian** (daily audit, files Tsuioku material after approval); Dora (document filing), Della (deadlines), Quinn (open-question queue), Penny (payments tracking), Milo (forwarded mail), Felix (fraud watch), Eva (case management), Roberto (public-records research); Fafnir (vehicle repair project), Alice (auto insurance claims), Velma (VA benefits paperwork). Roster: `03-projects/tsuioku-librarian/TsuiokuLibrarianBotPlan.org`

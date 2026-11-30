@@ -1,0 +1,85 @@
+:PROPERTIES:
+:ID:       35a61cd7-4168-49e3-8b16-2df779744ac4
+:END:
+#+AUTHOR: Hermes
+#+CATEGORY: 02-infrastructure
+#+CREATED: [2026-11-28 Sat 19:01]
+#+LAST_MODIFIED: [2026-11-28 Sat 19:01]
+#+TITLE: Home directory space report (T470s / gptix)
+#+NODE-NAME: T470sHermesDiskReport
+#+FILETAGS: :infrastructure:t470s:hermes:disk:session:
+#+DATE: [2026-11-28 Sat 19:01 EST]
+#+DESCRIPTION: 10 largest folders under /home/gptix and safe cleanup suggestions. Nothing was deleted.
+#+SOURCE: Hermes on the T470s, 2026-11-28 Sat 19:01 ET. Filed from the copy George provided in chat; the machine original remains at ~/hermes-test.org.
+
+* Summary
+Total home directory usage: *53G*. The root filesystem is 475G with 87G
+used (19%%) and 388G free — there is no space pressure right now, so the
+items below are housekeeping, not emergencies.
+
+* 10 largest folders under ~ (top level)
+| # | Folder                                   | Size  |
+|---+------------------------------------------+-------|
+| 1 | ~/Videos                                  |  25G  |
+| 2 | ~/.hermes                                 | 8.0G  |
+| 3 | ~/.cache                                  | 5.7G  |
+| 4 | ~/.local                                  | 3.6G  |
+| 5 | ~/Downloads                               | 2.9G  |
+| 6 | ~/.config                                 | 2.0G  |
+| 7 | ~/proton-mail-export-cli-linux_x86_64     | 1.7G  |
+| 8 | ~/local-side-backup-2026-10-29            | 1.7G  |
+| 9 | ~/local-side                              | 592M  |
+| 10| ~/local-side-private                      | 395M  |
+
+* What is large, and what is safe to clean
+** ~/Videos — 25G (by far the biggest)
+The single dominant item. Not a cache; likely real media (recordings,
+exports, downloads). *Do not bulk-delete.* Review by hand and remove only
+clips you no longer want. This is the one place worth a deliberate look.
+
+** ~/.cache — 5.7G (safe to clear)
+Regenerable caches. Safe to remove; applications rebuild them on next use.
+- =~/.cache/BraveSoftware= — 2.0G (Brave browser cache; clears on its own, or via Brave settings)
+- =~/.cache/mise= — 820M (tool/version cache)
+- =~/.cache/uv= — 785M (Python package cache; =uv cache clean=)
+- =~/.cache/ms-playwright= — 700M (browser binaries for Playwright; safe unless you use it)
+- =~/.cache/yay= — 597M (AUR build cache)
+
+** ~/Downloads — 2.9G (review, then clear)
+Contains a cluster of hidden temp dirs that look like leftovers from an
+updater: =~/Downloads/.sand-update-*= (six or more, ~140M each, ~800M+ total).
+These are almost certainly safe to remove once you have confirmed no update
+is mid-flight. The rest of Downloads is mixed; review before clearing.
+
+** ~/.hermes — 8.0G (in use — be careful)
+- =~/.hermes/hermes-agent= — 4.7G (the agent install — *do not delete*)
+- =~/.hermes/tools= — 1.5G, =installs/= — 907M, =cache/= — 833M
+The =cache/= subfolder is the only part that is routinely regenerable.
+Do not touch =.hermes/.env= or the tool/install trees without checking first.
+
+** ~/.local — 3.6G (mostly in use)
+- =~/.local/share/mise= — 2.9G (installed toolchain versions; prune old versions with =mise= rather than =rm=)
+- =~/.local/share/nvim= — 257M (Neovim data/plugins)
+- =~/.local/share/uv= — 222M
+Leave as-is unless you are pruning unused mise tool versions deliberately.
+
+** ~/.config — 2.0G
+Configuration, not caches. Do not bulk-delete. Worth a look only for
+obviously abandoned app config dirs. (=~/.config= is likely a git repo — if
+so, roll back in Magit rather than deleting.)
+
+** Stray top-level items — ~3.8G combined
+- =~/proton-mail-export-cli-linux_x86_64= — 1.7G: a downloaded export tool; if the export is done, the binary + its data can go.
+- =~/local-side-backup-2026-10-29= — 1.7G: a dated backup snapshot; keep unless you have verified a newer backup exists.
+- =~/local-side= — 592M and =~/local-side-private= — 395M: likely project data — keep.
+
+* Suggested order of attack (all reversible, nothing done yet)
+1. Clear =~/.cache= subfolders (≈5.7G) — safe, regenerates.
+2. Remove =~/Downloads/.sand-update-*= leftovers (≈800M+) after confirming no update running.
+3. Trim =~/.local/share/mise= old tool versions with =mise= (potentially ~1–2G).
+4. Review =~/Videos= by hand — the real prize (~25G), but manual only.
+5. Decide on =~/proton-mail-export-cli-linux_x86_64= (1.7G) once the export is finished.
+
+* Note
+Nothing has been deleted. This file is informational only. Confirm each
+step before running a cleanup.

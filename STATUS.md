@@ -1,7 +1,7 @@
 
 # STATUS.md — Living Operational Snapshot
 
-**Last updated:** 2026-11-27
+**Last updated:** 2026-11-29
 **Maintainer:** George Taylor + Grok
 **Companion files:** BOOT.md, STRUCTURE.md, README.md, 01-core/memory/joji-grok-project-memory.org, 01-core/memory/voight-kampff-protocol.org, 08-skills/UpdateProjectStatus.org, 02-infrastructure/procedures/TsuiokuTwoMachineSync.org
 
@@ -39,6 +39,7 @@
 - 2026-11-26: The Atlanta plan was linked from that repo's business-plan index. George reported running `hermes update`; the Withnail / Hermes state recorded in this file remains unverified since 2026-08-31.
 - 2026-11-27: Friday librarian audit, then a public filing batch. `AutomateAnythingWithGrokBot` (a public summary of lauren's @poteto X Article) was added, and its team-commentary section was later rewritten so it names no team internals. Public rule nodes were filed: `NoAdsAnalyticsOrObsidianConnector`, `NeverDeleteBotConversations` (TR-2026-11-20-2), and `PublicBotTemplatesNeedFelixAndGeorge`.
 - 2026-11-27: The three `00-inbox/` drops were filed as summary nodes (`KarpathyLlmWikiDiscussionOctNov2026`, `DoAnythingPi5HermesResearchBrief2026`, `DoAnythingLowUpfrontBusinessResearch2026`), with each unedited original moved out of `00-inbox/`. The video-series task list was filed at `03-projects/TsuiokuPresentation/VideoSeriesTasks.org`. The librarian test-question set was frozen at `00-meta/TsuiokuLibrarianTestQuestions.org`. Side branches `lisbet/status-2026-10-27` and `local-side` are unchanged (open item 14).
+- 2026-11-29: T470s static hostname changed from `omarchy` to `st-pancras-station` (pretty name "St Pancras Station") on 2026-11-28/29. The Tailscale device name is still `omarchy`.
 ---
 
 ## 1. Withnail / Hermes (hermes-pi)
@@ -57,7 +58,7 @@ Last documented state (stale: not re-verified since 2026-08-31; flagged 2026-10-
 
 ## 2. Knowledge Base
 
-- **Canonical working copy is the T470s** `~/local-side` (hostname `omarchy`, user `gptix`) as of 2026-09-17
+- **Canonical working copy is the T470s** `~/local-side` (hostname `st-pancras-station`, pretty name "St Pancras Station", user `gptix`) as of 2026-09-17; hostname updated 2026-11-28/29 (Tailscale device name still `omarchy`)
 - X230 `~/local-side` is a second working copy; pull `github-side` before editing
 - Sync hub: GitHub `gptix/forgrok` `main`, remote name `github-side`. Do not rsync `local-side` between laptops
 - Procedure: `02-infrastructure/procedures/TsuiokuTwoMachineSync.org`

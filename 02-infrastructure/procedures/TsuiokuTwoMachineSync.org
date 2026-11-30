@@ -5,14 +5,14 @@
 #+AUTHOR: George Taylor
 #+CATEGORY: 02-infrastructure
 #+CREATED: 2026-09-17
-#+LAST_MODIFIED: 2026-09-17
+#+LAST_MODIFIED: 2026-11-29
 #+TITLE: Tsuioku Two-Machine Sync
 #+NODE-NAME: TsuiokuTwoMachineSync
 #+FILETAGS: :tsuioku:git:t470s:x230:magit:procedure:
 #+DESCRIPTION: How the T470s, X230, and GitHub github-side remote stay in sync after the 2026-09-17 canonical cutover.
 
 * Roles as of 2026-09-17
-- Canonical working copy: T470s (hostname omarchy, user gptix) ~/local-side
+- Canonical working copy: T470s (hostname st-pancras-station, pretty name "St Pancras Station", user gptix) ~/local-side; hostname updated 2026-11-28/29 (Tailscale device name still omarchy)
 - Sync hub and Grok-visible mirror: GitHub gptix/forgrok main, git remote name github-side
 - Second working copy: X230 (gt-thinkpad-x230, user gt) ~/local-side
 - hermes-pi is not a Tsuioku git working copy

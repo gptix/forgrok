@@ -1,0 +1,29 @@
+:PROPERTIES:
+:ID:       25c0ef09-169d-4f79-9fa5-b8374499c101
+:END:
+#+AUTHOR: George P. Taylor IX
+#+CATEGORY: 02-infrastructure
+#+CREATED: [2026-11-29 Sun 20:19]
+#+LAST_MODIFIED: [2026-11-29 Sun 20:46]
+#+TITLE: T470s Hermes — Session Description
+#+NODE-NAME: T470sHermesSession
+#+FILETAGS: :infrastructure:t470s:hermes:omarchy:session:
+#+DESCRIPTION: Pithy description of the Hermes agent on the T470s and its 2026-11-28/29 working session: disk report, hostname rename to st-pancras-station, and the email-capability finding. Links to the unedited original.
+
+* What this is
+A description of the Hermes agent on the T470s, the canonical Tsuioku box, and of its working session of 2026-11-28/29. The session was run local-first, as a test of Hermes as a hands-on helper on this machine. Unedited original: [[file:T470sHermesDiskReport-2026-11-28.org][T470sHermesDiskReport]] (copy of =~/hermes-test.org= as written on the T470s).
+
+* The machine
+- ThinkPad T470s, user =gptix=, Omarchy (Arch Linux + Hyprland).
+- Public repo =~/local-side= (=gptix/forgrok=); private =~/local-side-private= (=gptix/tsuioku-private=).
+- Hostname changed during this session from =omarchy= to =st-pancras-station= (pretty name "St Pancras Station").
+
+* What Hermes did
+1. Disk report. Measured the home directory at =53G= and wrote =~/hermes-test.org= listing the ten largest folders with safe cleanup suggestions. Nothing was deleted; the root filesystem is only 19% used, so this was housekeeping, not an emergency.
+2. Hostname. Ran =hostnamectl set-hostname st-pancras-station=, set the pretty name, added a =127.0.1.1= line to =/etc/hosts=, and restarted =avahi-daemon= so mDNS advertises =st-pancras-station.local=. No inbound =sshd= runs here, so the outbound =known_hosts= entries (X230, an Android/Termux host on the LAN, hermes-pi.local) are unaffected. The Tailscale device name still reads =omarchy= (rename separately if wanted).
+3. Email. Confirmed no mail transport is installed (no himalaya, msmtp, sendmail, or Proton Bridge), so Hermes cannot send mail from this machine; the standing rule also forbids sending on George's behalf. =gptix@mail.grokbot.com= is the Grok Bot inbox, not reachable from here.
+
+* Status and rules applied
+- Agents drop files only in =00-inbox=; George approves; nothing is committed or pushed without his OK.
+- Public-safe: no secrets, no private material, no tokens.
+- Every claim links back to its source; the original session artifact is linked above and left unedited.
