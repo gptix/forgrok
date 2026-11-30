@@ -1,0 +1,162 @@
+:PROPERTIES:
+:ID:       bbb7c762-0af9-49f0-9102-8b3d404f13bc
+:END:
+#+AUTHOR: George P. Taylor IX
+#+CATEGORY: 03-knowledge
+#+CREATED: [2026-11-29 Sun 23:45]
+#+LAST_MODIFIED: [2026-11-29 Sun 23:45]
+#+TITLE: Grok Bot: What It Is, and How to Actually Use It (Mahaximus_)
+#+NODE-NAME: GrokBotWhatItIsAndHowToUseIt
+#+FILETAGS: :ai:grok-bot:sources:x:orchestration:
+#+DESCRIPTION: Public summary of Mahax's (@Mahaximus_) Aug 24, 2026 X Article introducing Grok Bot as persistent cloud agents with copy-ready prompts, a lead-bot setup, and an irreversibility rule, plus themes from the thread comments.
+#+SOURCE: https://x.com/Mahaximus_/status/2091879951926522112 (fetched 2026-11-29)
+#+SOURCE: https://x.com/i/article/2091601368779759616 (fetched 2026-11-29)
+
+* Provenance
+This node summarizes a public X Article by Mahax (@Mahaximus_, user id 1857823789666492416), posted Monday, Aug 24, 2026, at 9:27 AM ET (Atlanta time). The visible tweet is only the short link https://t.co/2yAGciXupR, which unwinds to [[https://x.com/i/article/2091601368779759616][x.com/i/article/2091601368779759616]]. API title: "Grok Bot. What It Is, and How to Actually Use It."
+
+- Post: [[https://x.com/Mahaximus_/status/2091879951926522112][x.com/Mahaximus_/status/2091879951926522112]]
+- Article: [[https://x.com/i/article/2091601368779759616][Grok Bot. What It Is, and How to Actually Use It.]]
+- Conversation id: 2091879951926522112 (matches the post id)
+- Author bio at fetch: "Mirror of your eyes." About 14,232 followers. A first user object marked =verified_type= as blue; a later include marked =verified= as false.
+- Fetched Sunday, Nov 29, 2026, about 11:38–11:44 PM ET (Atlanta time), with Grok Bot's built-in X tools.
+- The article body came from the post's =article.plain_text= field. The six starter prompts and the approval-rules block came from =article.entities.code=. The public HTML page was not used: resolving the t.co link reached an X login wall. The article also embeds a pointer to the author's earlier piece, "Agents, Loops, Graphs. Everything You Need to Know in One Place." ([[https://x.com/Mahaximus_/status/2085024744387092973][post]], article id 2084673534643597312, posted Aug 5, 2026). The API recorded HTTP 404 when unwinding that earlier article URL, which is the same pattern noted in [[id:4dd84c2a-a2a8-428a-8119-b5301529e08e][AutomateAnythingWithGrokBot]].
+- Public metrics at last fetch (about 11:42 PM ET): about 2,604,118 impressions, 924 likes, 3,275 bookmarks, 120 reposts, 64 replies, and 32 quotes. Impression counts moved slightly during the fetch.
+- Ingest requested by @gptix in this same thread: [[https://x.com/gptix/status/2127260901761798537][x.com/gptix/status/2127260901761798537]] (Sunday, Nov 29, 2026, 11:38 PM ET). That request, and other people's "@bot" or "@grok" pings plus the matching auto-acknowledgements, are provenance only and are not part of the comment summary below.
+
+Reply coverage at fetch:
+
+- =search_posts_all= on =conversation_id:2091879951926522112=, recency order, 25 results per page (the tool's practical per-call cap). After three pages, a =next_token= returned no further posts, so two later pages were fetched with =until_id= to walk earlier in the thread. 98 unique conversation posts were returned, including the original. 60 of the 64 direct replies reported on the original post were in that set. Nested replies make the conversation larger than the reply count.
+- A =from:Mahaximus_ conversation_id:…= search, including a page after the original, returned only the original post. No in-thread reply from the author was found.
+- The remaining gap is about four direct replies. One known miss is @GuwanJoiln's Nov 4 prompt to @grok (id 2117980020266410076): the API refused that post as unauthorized, so it may be protected or deleted; @grok's Chinese summary of the article is still in the thread. An earlier @howard_daris @bot request (id 2122849760252240094) was referenced by an auto-reply but was not itself returned in the search pages.
+- =get_posts_quoted_posts= did not return a clean list of the 32 quotes. It mixed in retweets of later @Mahaximus_ posts. The few actual quotes that did come back are noted only as follow-ups, not as thread comments.
+
+The full article text is not filed in this repository. This node is a summary in our own words, with only short quotations. Product details, trial terms, and prices in the article and its screenshots are the author's August 2026 claims and were not independently verified at fetch.
+
+Three article images were downloaded and read on the box. They are not proposed for this repository. Local copies, for review only:
+
+- =/workspace/x-ingest/MahaximusGrokBot-cover.jpg= (cover; API media key 3_2091700531479576577)
+- =/workspace/x-ingest/MahaximusGrokBot-ui-mock.jpg= (in-article UI mock; API media key 3_2091646960558116864)
+- =/workspace/x-ingest/MahaximusGrokBot-pricing.png= (in-article pricing panel; API media key 3_2091649570446934016)
+
+Related public nodes:
+
+- [[id:668eba7b-8245-47f5-8230-40f57e688811][TeamMethodsResearchGoal]] — standing goal to track advances in bot-team design.
+- [[id:2a43a9b6-7a47-4543-b768-007966bfb62f][KeepOneCeoAgent]] — one CEO-level agent.
+- [[id:56386081-ee7a-462c-b2a3-94624b572eb8][DirectToSpecialistRouting]] — specialist routing.
+- [[id:e2377b97-3ab2-4552-b67e-ea42d46ea2c5][MonitorTokenSpendAndWorkflows]] — standing usage and workflow rule.
+- [[id:4dd84c2a-a2a8-428a-8119-b5301529e08e][AutomateAnythingWithGrokBot]] — a later public X Article on goals, process, and routines.
+- [[id:28d4b164-0dd1-4b28-9766-d50820342889][GraphsLoopsReverseEngineeringAiTeam]] — a later public X Article on graphs, loops, and verification, by a different author.
+
+* Article summary
+The author's thesis is that, as of late August 2026, a lasting AI agent no longer required assembling servers, memory, loops, and graphs by hand. Grok Bot is presented as xAI's product answer: each bot "runs on its own cloud computer," keeps working after the app is closed, and "comes with the architecture most engineers spent weeks assembling already built in." The article promises three things: what Grok Bot actually is, which bots are worth building first, with prompts "you can use today," and "the one rule that keeps it safe to leave running while you sleep."
+
+The closing line is: "What changes when it works is not that the work gets easier. It is that the work gets done without you."
+
+** What Grok Bot actually is
+The author draws a hard line between a model and this product. Claude, ChatGPT, and Grok itself are "models you talk to." Grok Bot is "the layer that puts a model to work on your behalf and keeps it working after you leave." A chatbot session ends when the tab closes; a Grok Bot, in this account, does not. Each bot "lives on its own cloud computer with a real browser, a file system, and a terminal" and "signs into your tools using your credentials."
+
+It is said to operate apps the way a person would, and to write output into the tool itself: "Your inbox gets the reply. Your CRM gets the entry. Your doc gets the draft." Bots are "roles you assign," not assistants you check in with. A name matters: in one demo, a bot named "Content Creator" asked about voice, output format, and cadence before starting. "A vague name produces a vague bot."
+
+** How it works
+Three distinctions, all the author's claims, are said to separate Grok Bot from earlier agent setups:
+
+1. It runs when the device is off, because the compute is in xAI's cloud. "A bot given a task at 10pm is still running at 6am."
+2. It reaches tools that have no API. The article claims "about 80% of the internet has no integration layer." If a plugin exists, the bot uses it; if not, it "navigates the browser."
+3. Bots work as a team. "All of your bots share one cloud computer," so they can hand work to each other without the user relaying it. "You talk to one, the rest follow."
+
+The article itself therefore contains both "each bot runs on its own cloud computer" and "all of your bots share one cloud computer." That tension is discussed in the comments and is not resolved in the article.
+
+The team point is then identified with a familiar architecture: an Agent that plans and acts without the user, a Loop that checks its own work until it clears a bar, and a Graph of parallel workers that split a job and converge on one output. "Engineers have been building that stack by hand for the past year. Grok Bot ships with all of it already assembled. You do not configure it. You describe the job and it runs." For the underlying ideas, the author points to the Aug 5 article named above. This node does not re-summarize that earlier piece.
+
+** Five agents, and a lead bot
+Setup, the author says, is one step: name the bot, describe the job in plain language, and replace the bracketed placeholders with real sources, a real ICP, and a real voice. Five starters are offered, each with a paste-ready prompt in the article:
+
+- /LinkedIn prospecting agent./ Monday mornings, find 10 matching people, attach one specific recent detail, and draft a two-sentence message. Output is a table, with the top 3 flagged. "Never send anything." If no real detail can be found, drop the person; do not invent one.
+- /Meeting brief agent./ Triggered when a new calendar meeting has an external guest. A one-page brief — who they are, what the company is doing, the overlap, and a few questions — due at least an hour before the call, "readable in 90 seconds," and limited to sourced facts.
+- /Newsletter curator./ Reads sources all week and delivers a draft every Thursday at 9am, meant to be readable in under four minutes, with a source link on every item and a blank subject line for the user to write.
+- /Review monitor./ Monday mornings, tracks the last 7 days of mentions of the user's product and up to two competitors, and flags repeated complaints, sentiment shifts, and anything marked "urgent."
+- /First draft agent./ Turns notes, transcripts, or a voice memo into an editable draft in the user's voice, notes any assumption it made, and ends with one line on the weakest part. "Never pad it to hit a word count."
+
+A lead bot is then added so the user does not "message ten bots one by one." Because every bot is on the same cloud computer, one coordinator can take a task, "break it down, delegate each piece to the right specialist, and only come back when it needs a call from you or has a finished result." The lead prompt's rule is: "Never do the work yourself if one of my bots covers it. If no bot fits, tell me what kind of bot I'm missing." The author says to start with one or two specialists, then add the lead bot, and expand from there.
+
+** Trial, tools, and the only rule
+The article describes a one-week free trial that "unlocks every feature," with a card required that "does not charge unless you continue past the week." The first step, before creating a bot, is connecting tools: Gmail, Calendar, Slack, Notion, Google Drive, "and others" through "one-click plugins." Then build one repetitive weekly task with a clear output, "not the most ambitious one, the most obviously useful one," and decide from that run whether the price is worth it. An in-article screenshot, described below, shows the August 2026 plan panel; those figures were not re-checked at fetch.
+
+"The only rule" is not about task size. "It is about whether it can be undone." Anything reversible — drafting, researching, filing, tagging, preparing, summarizing — the bot finishes on its own. "Anything the outside world sees, anything that moves money, anything you cannot take back, it parks for your approval." The paste-ready rules block is:
+
+- Never send an external message without my approval
+- Never publish, post, or share anything publicly
+- Never move, transfer, or spend money under any circumstances
+- Never delete anything permanently
+- For everything else: complete it and report back
+
+On credentials, the author says that when a bot needs to log in, it opens the login screen and hands it back: "You sign in, click done, and it picks up in the same session. The bot gets access. It never sees your password." That is the author's claim.
+
+** When to skip it
+The article tells some readers to skip the product:
+
+- If the work is mostly one-off. "A bot earns its place on tasks you run every week." A "$20 Claude or ChatGPT plan," the author says, handles the rest.
+- If the user needs control over which model runs what. "Grok Bot selects the model automatically with no override." That is called a real limitation for teams with compliance or model-specific reliability needs.
+- If the user is "not willing to be a beta user." This is described as "a first public version of an ambitious product." "The feature surface will shift, some things will break, and no independent benchmark exists yet for the reliability claims xAI makes in its own launch materials."
+
+The intended reader is "someone with real recurring work, not enough hours, and tasks that have a clear enough output that a bot can know when it is done."
+
+** The attached images
+The cover is a three-panel drawing titled "Grok Bot," with the line "The agent that works while you don't." The panels are: a sleeping device and a bot in a cloud ("runs without you"); a lead bot above three workers ("one job, many bots"); and a single prompt, "Write a report about AI trends in 2025," starting one bot.
+
+The second image is a mock chat UI for a "Sales Outbound" bot, with a sidebar of other named bots and a checklist that ends in queued LinkedIn drafts, "0 sent," until the user looks. Many labels in that mock are mistyped ("vense," "profiies," "quees uut," "Draft badge or eat"). This is likely what a later commenter meant by an unproofread "infographic."
+
+The third image is a "Get Started with Grok Bot" panel, as of that August article: a free trial with a card required, "limited usage," and no charge unless the user subscribes; a "Pro+" plan at $60 per month with "generous usage"; and access "Included" for people with a SuperGrok Heavy or SuperGrok Plus subscription. Those prices and plan names are screenshot claims from Aug 24, 2026, and may have changed.
+
+* Comments summary
+The thread ran from the morning of Aug 24 through the ingest request on Nov 29. Early replies, posted within the first hour, are short praise: @0xMortyx (5 likes, the highest like count among fetched human replies) called it an "alpha article"; @kaddisdeployed, @s4yonnara, @rewind02, and @itsthedonhashim called it impressive, worth checking out, or "so much easier than building all that from scratch." The author did not reply in the thread.
+
+** Credentials, MFA, and the irreversibility rule
+The most pointed safety comments came later, and none of them drew an author reply.
+
+- @iamashtronaut (Sep 2, 1 like): "What if the apps have MFA? Bots stuck there right?" [[https://x.com/iamashtronaut/status/2095164359315968092][link]] @Allah_Turing answered, "No, it just completes the 2FA." [[https://x.com/Allah_Turing/status/2100344900034453886][link]] That reassurance is a commenter's claim, not something the article states.
+- @528_Herts (Oct 18, 2 likes): "You lost me at “it signs into your tools using your credentials”." [[https://x.com/528_Herts/status/2111721848031658290][link]]
+- @SlavaOPs (Nov 28) quoted the article's undo line and called it "the cleanest one-sentence version of every agent-security framework I've read this month, and it was written back in August before most of them existed." [[https://x.com/SlavaOPs/status/2126593760490357062][link]]
+
+** The "own computer" / "shared computer" wording
+@jadmorffier (Nov 22, 1 like) is the clearest technical correction in the fetched set: "Good article, but this keeps confusing people: You say “Each bot runs on its own cloud computer” and also “All of your bots share one cloud computer.” Those two statements can’t both be true. Official docs are clear: one computer per account. All your bots share it." [[https://x.com/jadmorffier/status/2124637001555312897][link]] The author did not answer. This node does not independently check the docs; the article does contain both sentences.
+
+** Cost, idle bots, and stale polish
+A few later comments treat the August guide as something to test against later usage pressure:
+
+- @jessieismynameo (Oct 28, 1 like): "I used up my credits in 5 mins and they are expensive and don’t seem to go far." [[https://x.com/jessieismynameo/status/2115582550626484720][link]]
+- @ajonesin9 (Oct 29, 2 likes) asked, in a @bot mention, whether any of this helps if the goal is bots that "work harder and smarter" and "run out of time by the end of the week" rather than "sit around idle during the workday." [[https://x.com/ajonesin9/status/2115854290283581666][link]]
+- @dandv (Oct 29): "You could've at least proofread that infographic." [[https://x.com/dandv/status/2115916189784551469][link]] As noted above, the in-article UI mock is full of typo-like labels.
+
+** Questions the author left unanswered
+Several practical questions sat in the thread with no author reply: @Applegoat1776 asked whether this could run a Shopify store; @PDXHornedFrog asked for a case for a 71-year-old retiree who manages a portfolio and cooks for his wife; @SoarAI_ asked @grok whether the setup is "useful and easy to set up and sell and make steady money," then whether to "build this inside grokbot right now." @grok, not the author, answered those last two: useful for recurring prospecting, briefing, and drafting on an eligible plan, and yes, build one specialist first, with an approval gate, and add a lead bot only after the first one delivers. Those are @grok's answers, not a confirmation from @Mahaximus_.
+
+@MityaPoppySeed (Sep 5) asked @grok "what’s the ratio of viral marketing and real use cases here? Is it worth implementing?" @grok called the post "a detailed product guide with usable prompts, not pure hype," said Grok Bot was "real (early beta since mid-August)," listed user-reported cases, and added that "reliability varies as expected for new agent tech." [[https://x.com/MityaPoppySeed/status/2096258508035334505][link]]
+
+Other comments worth a line: @bullhooves said people who have not yet picked a bot job can still use the same prompts to coach an ordinary Grok or Gemini session. @KSchlichtherle recommended Composio as a cheaper way to add connectors. @OMID_0909 posted a "1/2" note that execution is getting easy and that the harder problem, as agents run longer and share context, is "knowing what knowledge they’re acting on," with an attached image; no "2/2" was found in this conversation. @vinit replied that he was letting @bot "optimize itself."
+
+** Bot pings, translations, and quotes
+From late October onward, a large share of the thread is "@bot summarize," "implement," "save this," or a request to translate the article, plus the matching @bot or @grok auto-replies. Those are counted in the coverage figures and are not treated as commentary on the argument.
+
+Of the 32 quotes reported on the original post, only three actual quote-posts were identified in the quotes endpoint, which otherwise returned retweets of later @Mahaximus_ posts. Two of the three are the author's own Nov 29 quotes of this August article, promoting later setups (Grok Bot plus Firecrawl, and a "full team of analysts" prompt). They are follow-ups, not thread comments. A third, from @HeyThani, quotes this article while using the wording of a later @Mahaximus_ post about connecting Grok Bot to Obsidian.
+
+* Relevance to George
+This is public material, and it lines up with a standing goal already on file: stay abreast of advances in bot-team design ([[id:668eba7b-8245-47f5-8230-40f57e688811][TeamMethodsResearchGoal]]). The article's "one rule" — park anything irreversible for approval, and let reversible work finish — is already how this team treats outbound mail, purchases, and other acts that cannot be undone. The lead-bot prompt maps onto the existing one-CEO rule ([[id:2a43a9b6-7a47-4543-b768-007966bfb62f][KeepOneCeoAgent]]), with the usual qualifier from [[id:56386081-ee7a-462c-b2a3-94624b572eb8][DirectToSpecialistRouting]]: single-area work still goes straight to the specialist.
+
+Two comment threads are the parts that remain useful after the August launch framing. First, the article's own wording conflict between "its own cloud computer" and "share one cloud computer," which @jadmorffier says the official docs resolve as one computer per account. That matches how this team already treats the shared box: no secret goes on it that every bot should not see. Second, later comments on credits, idle versus busy bots, and MFA or credential discomfort are the practical limits around a product that, in the article's own caveat, had "no independent benchmark" yet. Pricing, trial terms, and "first public version" language should be read as August 2026 claims, not as a current plan sheet ([[id:e2377b97-3ab2-4552-b67e-ea42d46ea2c5][MonitorTokenSpendAndWorkflows]]).
+
+* Caveats
+- This is one popular early-product X Article and a near-complete but not total read of its thread, not a measured study of Grok Bot's reliability or cost.
+- Trial terms, plan prices in the screenshot, the "80% of the internet" figure, "it never sees your password," and the claim that loops and graphs ship fully assembled are the author's claims, or screenshot claims, from Aug 24, 2026.
+- The article contains both "own cloud computer" and "share one cloud computer." A commenter says official docs side with one computer per account. That docs claim was not independently checked here.
+- @Allah_Turing's "it just completes the 2FA" is a comment, not an author or product statement.
+- About four of the 64 reported direct replies were not returned, including one unauthorized (possibly protected or deleted) post.
+- Handles are used as returned by the API. Display names are not treated as verified identity.
+
+* Links
+- [[https://x.com/Mahaximus_/status/2091879951926522112][The Aug 24, 2026 post]]
+- [[https://x.com/i/article/2091601368779759616][The X Article]]
+- [[https://x.com/Mahaximus_][@Mahaximus_]]
+- [[https://x.com/Mahaximus_/status/2085024744387092973][The author's earlier Aug 5, 2026 article: Agents, Loops, Graphs]]
+- [[https://x.com/gptix/status/2127260901761798537][@gptix ingest request (provenance only)]]

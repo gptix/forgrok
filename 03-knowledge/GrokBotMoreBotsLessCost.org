@@ -1,0 +1,187 @@
+:PROPERTIES:
+:ID:       863a5b6c-4278-416e-8817-6f0b92c1a5ac
+:END:
+#+AUTHOR: George P. Taylor IX
+#+CATEGORY: 03-knowledge
+#+CREATED: [2026-11-29 Sun 23:35]
+#+LAST_MODIFIED: [2026-11-29 Sun 23:35]
+#+TITLE: Grok Bot: More Bots, Less Cost (choopyplug1)
+#+NODE-NAME: GrokBotMoreBotsLessCost
+#+FILETAGS: :ai:grok-bot:sources:x:usage:multi-agent:
+#+DESCRIPTION: Public summary of chuplung's (@choopyplug1) Nov 22, 2026 X Article on a 20-bot Grok Bot system built on three cost laws, plus themes from the thread comments.
+#+SOURCE: https://x.com/choopyplug1/status/2124533429123322065 (fetched 2026-11-29)
+#+SOURCE: https://x.com/i/article/2124519992410460161 (fetched 2026-11-29)
+
+* Provenance
+This node summarizes a public X Article by chuplung (@choopyplug1, user id 1833752157834686464), posted Sunday, Nov 22, 2026, at 11:00 AM ET (Atlanta time). The short post links to the article at https://t.co/wUMZDEUuIj, which unwinds to [[https://x.com/i/article/2124519992410460161][x.com/i/article/2124519992410460161]]. API title: "Grok Bot: More Bots, Less Cost. The 20-Bot System" (trailing space in the API field).
+
+- Post: [[https://x.com/choopyplug1/status/2124533429123322065][x.com/choopyplug1/status/2124533429123322065]]
+- Article: [[https://x.com/i/article/2124519992410460161][Grok Bot: More Bots, Less Cost. The 20-Bot System]]
+- Conversation id: 2124533429123322065 (matches the post id)
+- Author bio at fetch: "Content creator | AI research & agentic systems" (the API spelling begins with a non-ASCII C). About 3,922 followers. Not marked verified.
+- Fetched Sunday, Nov 29, 2026, about 11:32–11:35 PM ET (Atlanta time), with Grok Bot's built-in X tools.
+- The article body came from the post's =article.plain_text= field. Prompt and ledger examples came from =article.entities.code=. The API recorded HTTP 404 when unwinding the article URL, even though the article body was present on the post object (same pattern as [[id:4dd84c2a-a2a8-428a-8119-b5301529e08e][AutomateAnythingWithGrokBot]]). Diagrams and some quoted screenshots are in article images and were not transcribed.
+- Public metrics at last fetch (about 11:35 PM ET): 745,233 impressions, 393 likes, 1,319 bookmarks, 36 reposts, 79 replies, and 13 quotes. Impression counts moved slightly during the fetch.
+- Ingest requested by @gptix in this same thread: [[https://x.com/gptix/status/2127259369645781048][x.com/gptix/status/2127259369645781048]] (Sunday, Nov 29, 2026, 11:32 PM ET). That request, and other people's "@bot" pings plus @bot auto-acknowledgements, are provenance only and are not part of the comment summary below.
+
+Reply coverage at fetch:
+
+- =search_posts_all= on =conversation_id:2124533429123322065=, recency order, six pages, 25 results per page (the tool's per-call cap). 125 conversation posts were returned besides the original. That count includes nested replies, @bot auto-replies, the author's early replies, and the ingest request.
+- The original post reported 79 replies. That figure is direct replies; nested replies make the conversation larger. Pagination reached the original post, so the public conversation appears complete.
+- A =from:choopyplug1 conversation_id:…= search found five author replies, all from about 11:08 AM ET on Nov 22, answering early compliments. No later in-thread reply from the author was found, including to the technical pushback summarized below.
+- =get_posts_quoted_posts= did not return a clean list of the 13 quotes. It mixed in retweets of later @choopyplug1 posts that themselves quote this article. Those later posts are noted only as follow-ups, not as thread comments.
+
+The full article text is not filed in this repository. This node is a summary in our own words, with only short quotations. Product details in the article were, the author says, checked on November 22, 2026.
+
+Related public nodes:
+
+- [[id:4dd84c2a-a2a8-428a-8119-b5301529e08e][AutomateAnythingWithGrokBot]] — lauren's (@poteto) Nov 18, 2026 article, which this piece cites for "separate the goal from the process" and for the Dr Eggbot v2 template.
+- [[id:28d4b164-0dd1-4b28-9766-d50820342889][GraphsLoopsReverseEngineeringAiTeam]] — another public X Article on coordinating bot work.
+- [[id:e2377b97-3ab2-4552-b67e-ea42d46ea2c5][MonitorTokenSpendAndWorkflows]] — standing usage and workflow rule.
+- [[id:2a43a9b6-7a47-4543-b768-007966bfb62f][KeepOneCeoAgent]] — one CEO-level agent.
+- [[id:56386081-ee7a-462c-b2a3-94624b572eb8][DirectToSpecialistRouting]] — specialist routing.
+- [[id:00a617e9-fd7b-40cf-b6bb-e21ce6ab5fba][RetireAndReplaceLongChatBots]] — handoff and retire rules.
+- [[id:9f1d2fe4-fcc4-44de-90e3-4bd8e025d174][NeverDeleteBotConversations]] — do not delete conversations.
+
+* Article summary
+The author's thesis is that most Grok Bot teams get more expensive with every added bot, because chats grow, briefs get pasted into the conversation, and routines "think from scratch." The system in the article is "wired the other way around." The short post's claim, treated here as the author's, is: "20 Grok Bots that cost less to run than 3." The article's TL;DR is that three laws make 20 bots cheaper to run than 3 badly wired ones, with a one-prompt Level 1 start in Part 7.
+
+The author places this in early November 2026 usage pressure: "Grok Bot meters started hitting 100% days before the reset. One Ultra user burned 99% of a week in 3 days." The article quotes Elon Musk: "The cost of serving Grok Bot was unsustainably high relative to revenue." It then claims "The fixes added about 7% more usage," and that the bigger lever is how bots are wired. Those figures and the unsustainably-high-cost quotation are the author's claims; this node does not independently verify them. Embedded in the article (and fetched separately) are Elon's Nov 8, 2026 post, "Grok Bot fixes for improved token efficiency and smarter behavior are underway" ([[https://x.com/elonmusk/status/2119419126045454531][link]]), and his Nov 18, 2026 quote of lauren's guide: "Treat Grok @Bot like a really smart employee" ([[https://x.com/elonmusk/status/2123161902683746640][link]]). The article's next step from that line: "one smart employee needs a task. 20 smart employees need a company."
+
+One published wording quirk: after saying most setups get pricier with every bot, the article says "This system flips it. More bots, more cost. More bots, less cost." The surrounding sentences, and the post itself, treat the intended contrast as this system getting cheaper as bots are added.
+
+** Where the limit goes
+The author says Grok Bot does not charge per message. It charges for the bot's work: tool calls, browser use, subagents, and re-reading the conversation on every turn. That last item is called "the silent killer": a three-week chat is re-read on every new reply. The flip side, in the same rule, is that an idle chat costs nothing.
+
+** The three laws
+1. /Idle is free./ Bots sleep by default. A bot only costs usage when it is woken up. "20 bots that wake up 6 times a week cost less than 3 bots on a 5-minute loop."
+2. /Pointers, not payloads./ Bots never paste work into chat. They pass a one-line pointer to a file, so chats "stay tiny, forever." A pasted brief, the author says, is re-read on every later turn; a pointer is "8 words."
+3. /Code over thinking./ Any job that repeats becomes a script. "A script runs for almost nothing. Thinking from scratch every morning doesn't."
+
+The author also says, in a closing caveat section titled "What The Hype Skips," that "gets cheaper as it grows" has a precise meaning: each new script and each new skill lowers the cost of later tasks, but the total bill still depends on how much work is given to the system. Heavy work (long browser sessions, big research jobs, subagents) "stays heavy." "20 isn't a goal. It's a ceiling that stays organized. If 9 bots cover your work, stop at 9." "The point was never more bots. It's more work per token."
+
+** The Ledger
+Before any bot, the author wants a shared folder on the account's cloud computer, which every bot on the account can see: the Ledger.
+
+- =ledger/board.md= — one table of open tasks: ID, Task, Owner, Status, plus a Roster of bots.
+- =ledger/budget.md= — today's budget and the current mode (starts as "Mode: Normal").
+- =ledger/tasks/= — one card per task. Template sections: Owner, Requested by, Due, Goal, Inputs, Done when, Do not.
+- =ledger/results/= — one file per finished task.
+- =ledger/scripts/= — repeated work turned into code.
+- =ledger/handoffs/= — short chat summaries for fresh starts.
+- =ledger/corrections/= — every time a bot's work is fixed, later moved to =corrections/done/=.
+- =ledger/refs/= — reference lists (competitors, sources).
+- =ledger/archive/= — verified results older than 30 days.
+
+Task cards start with Goal, not steps, following lauren's rule to separate the goal from the process. The bot figures out the steps; the human defines what done looks like. The author warns that bots on one account share the computer with no isolation: "Never put a password or token on it that you wouldn't give to every bot."
+
+** How to build it
+Do not build 20 bots on day one.
+
+- /Day one, 4 bots:/ Router (set as primary), Factory, and 2 specialists. Create the Ledger. Run 5 real tasks through task cards only. Break the habit of pasting briefs into chat.
+- /Week one, 9 bots:/ Add Coach, Auditor, and Governor, then the first full department. Turn on the 3 daily routines.
+- /Month one, 20 bots:/ Add Scripter and Archivist, then the other departments.
+
+A paste-ready Level 1 setup prompt is in the article (create the Ledger, the board table and Roster, the task-card template, budget.md, Router and Factory under 150 words, then ask which 2 weekly jobs to specialize). After that, paste the full Router and Factory prompts into their profiles. The author says day one can be done in about 15 minutes. At every level, retire what does not earn its place: a bot with no task in 2 weeks is merged or deleted, which is what Factory's "Retire when" field is for.
+
+The whole system, as designed, uses only 6 routines. Everything else runs only when Router hands it a card. Grok Bot routines can start on a schedule, a Slack message, a GitHub event, an email to the bot's own address, or a webhook. The author says schedules must be at least 5 minutes apart, and every test run spends real usage. Group chats are for watching a handoff; every bot in a group reads the shared context, so routine work should use direct one-line handoffs.
+
+** Guardrails
+The article says Grok Bot's own docs recommend having bots draft or recommend first, and requiring approval for sending, purchasing, deleting, publishing, or changing production systems. Three more settings:
+
+- /Stop now/ halts future actions but cannot undo what is already done, which is why approvals come first.
+- /Proactive messages/ are on by default; on team accounts, admins can turn them off in the Cursor dashboard.
+- /No secrets on the box./ All bots share one computer.
+
+If a bot pastes work into chat, log it in =ledger/corrections/= and put the bot on Auditor's watch list. If a bot keeps starting over, stop messaging it mid-task, because every new message makes a working bot stop and restart. If a routine failed overnight, some failures come from the shared Grok Bot limit and are not retried automatically; check the run history and rerun it.
+
+On "The X Subscription," the author says Grok Bot shares one weekly pool with Grok chat, Imagine, Voice, and Cursor, so Governor's usage number is everything, not just the bots.
+
+A shortcut named in the article: install Grok Bot's Dr Eggbot v2 template (released Nov 18) and paste the Factory prompt into its profile. Profiles are read before every step, so "a 2,000-word profile is a tax on every turn." Factory is told to keep every profile under 150 words.
+
+* The 20 bots
+The Core (01–05) never does the actual work. It routes, builds, teaches, checks, and budgets. The Cost Engine (06–07) is meant to make later weeks cheaper. The Departments (08–20) do the work in four teams; Router talks only to Leads, and Leads talk only to their own team. The author says the departments can be swapped for other work (sales, support, a side project); the structure stays the same.
+
+Every Lead uses the same prompt with the team names changed. Every specialist uses the Scout template with the job and reporting line changed. Notable anti-jobs on that template: never message the human directly; never browse when a connector or a script can get the data ("Browsing is the most expensive way to get data"); never paste results into chat. A specialist reads only the card's Goal, writes to the path in "Done when," and replies to its Lead with one line: "T-XXX ready."
+
+| # | Bot | Layer | Job | Notable prompt or schedule detail |
+|---+-----+-------+-----+-----------------------------------|
+| 01 | Router | Core | Only front door and primary Bot. Turns a request into a task card, adds it to board.md, and hands it to a Lead. | One-line handoff: "New task: ledger/tasks/T-XXX.md". Never does the task or pastes results. Replies to the human in 1–2 lines (id, owner, due). Checks budget.md; in Survival mode, routes only urgent tasks. If no Lead fits, asks Factory to propose a bot and does not create one. |
+| 02 | Factory | Core | Designs and creates new bots. | Checks the Roster first; if an existing bot can do it, stops. Asks at most 3 questions. Seven-field spec: Job, Anti-jobs, Reads, Writes (always =ledger/results/=), Reports to, Approval boundary, Retire when. Routines none by default. Profiles under 150 words. |
+| 03 | Coach | Core | Turns repeated corrections into shared skills. | Friday 17:00. Reads =ledger/corrections/= for the week, groups by bot and mistake type, writes or updates a skill when the same correction appears twice or more, flags repeat jobs as "script candidate" for Scripter, then moves processed files to =corrections/done/=. Report in at most 5 lines. |
+| 04 | Auditor | Core | Checks whether "done" is actually done, by sampling. | Weekdays 18:00. Checks 1 in every 5 tasks marked done, plus every task from a bot on the watch list, against the card's "Done when" list. Pass → "verified". Fail → "reopened" with one line, sent back to the Lead. Two failures in one week → watch list. Must not fix the work itself. Messages the human only if a bot stays on the watch list 2 weeks in a row. |
+| 05 | Governor | Core | Protects the weekly usage limit. | Every day 09:00. Asks "Usage %?" and wants one number from the usage dashboard. Daily budget = remaining % / days left. Modes: Normal (under 50% used); Economy (50–80%: halve routine frequencies, Auditor samples 1 in 10, browser tasks need approval); Survival (over 80%: only Router and routines marked "critical" run). If yesterday overran the daily budget, non-urgent board tasks move to tomorrow. Thresholds are the author's; tune them. |
+| 06 | Scripter | Cost Engine | Turns Coach's script candidates into code. | Reads the last 3 results of that job, writes Python or bash in =ledger/scripts/= with no API keys in the file, runs it once and compares, then tells the owning bot to run the script instead of redoing the job by hand. Marks the candidate "scripted." |
+| 07 | Archivist | Cost Engine | Writes short handoffs so long chats can be reset. | Sunday 18:00. For any bot with 15 or more tasks since its last fresh chat, writes a max-15-line handoff (open tasks and paths, decisions not yet in a skill, anything waiting). Sends one list: "Fresh chat needed: …". The human opens a fresh chat and starts with "Read ledger/handoffs/<file> and continue." Moves verified results older than 30 days to =ledger/archive/=. The author says memory and routines belong to the bot, not the chat, and the old chat stays. |
+| 08 | Research Lead | Research | Splits Router cards, hands them to Scout/Analyst, merges results. | Same Lead prompt for all four Leads. Never does specialist work. If a specialist is stuck twice, escalate to Router in one line. |
+| 09 | Scout | Research | Daily scan of sources in =ledger/refs/sources.md=. | Weekdays 07:00, runs =scripts/scan.py=. Specialist template, reports to Research Lead. |
+| 10 | Analyst | Research | Specialist under Research Lead (example in the article: weekly competitor scan). | Specialist template. Example card T-042: one table of competitor, plan, price, and change since last week, saved to results, status "review"; do not log in; do not message the human. |
+| 11 | Content Lead | Content | Lead for Writer, Editor, Designer. | Same Lead prompt; team names changed. |
+| 12 | Writer | Content | Specialist under Content Lead. | Specialist template. |
+| 13 | Editor | Content | Specialist under Content Lead. | Specialist template. |
+| 14 | Designer | Content | Specialist under Content Lead. | Specialist template. |
+| 15 | Build Lead | Build | Lead for Builder, Tester. | Same Lead prompt; team names changed. |
+| 16 | Builder | Build | Specialist under Build Lead. | Specialist template. |
+| 17 | Tester | Build | Specialist under Build Lead. | Specialist template. |
+| 18 | Ops Lead | Ops | Lead for Tracker, Reporter. | Same Lead prompt; team names changed. |
+| 19 | Tracker | Ops | Specialist under Ops Lead. | Specialist template. No separate prompt is given beyond the template. |
+| 20 | Reporter | Ops | Builds and sends a short daily standup. | Weekdays 08:30, runs =scripts/standup.py=, then one message to the human. The sample script parses board.md with no model "thought" spent on collecting the data; the bot only reads the short output and decides if anything needs the human. |
+
+* Comments
+The public conversation is a mix of early praise, a large number of "@bot, read/implement this" handoffs, some substantive agreement, and later technical pushback. @choopyplug1 replied only in the first minutes, to compliments, and did not answer the later questions about fresh chats, file collisions, or cost-shifting. @gptix's ingest request and the many @bot auto-acknowledgements are omitted here.
+
+** Early praise, and the author's only in-thread replies
+In the first half hour, several people thanked the author or restated a law. @vartekxx called it "Another banger article." @lessnnay wrote "finally,a way to scale without burning through limits"; the author replied, "yep, scaling without the pain finally." [[https://x.com/lessnnay/status/2124534477049528642][lessnnay]] / [[https://x.com/choopyplug1/status/2124535407849226420][reply]]
+
+@Serantych wrote "the real felx isnt 20 bots.,its knowing which 19 can stay asleep" (spelling as published). The author: "exactly, knowing when NOT to run them is key." [[https://x.com/Serantych/status/2124534715176845621][Serantych]] / [[https://x.com/choopyplug1/status/2124535434625896814][reply]]
+
+@pacarunn: "funny how \"less cost\" makes me want to try more bots." The author: "haha that's how the addiction starts." [[https://x.com/pacarunn/status/2124534958253347271][pacarunn]] / [[https://x.com/choopyplug1/status/2124535462064800091][reply]]
+
+@51bodila: "somewho finally dropped this! thanks mate, useful article." The author: "had to get this one out haha, cheers mate." [[https://x.com/51bodila/status/2124535083931472079][51bodila]] / [[https://x.com/choopyplug1/status/2124535524174307444][reply]]
+
+Others in the same vein, without an author reply: @ccarrrys on pointers-not-payloads; @hpx1107 ("code over thinking is my jam"); @0xCarnagee ("Super useful article for grokbot thanks bro"); @heyartzy ("clever way to keep things efficient"); @mysterious1193 ("Well done!!!!!"); @SICTWen ("这个太好了"); @Sir_Kevin_001 ("This is incredible! Thank you!").
+
+** Agreement with the three laws
+A few comments restated or extended a law rather than just praising it.
+
+- @dkolosovs: "\"pointers, not payloads\" is the single rule most multi-agent setups miss. re-reading bloated chat histories on every turn silently eats more budget than the actual tool calls." [[https://x.com/dkolosovs/status/2124539588752314741][link]]
+- @asksteve_ai: "Code over thinking saved me the most. Anything a script can decide, like whether there is anything new at all, should never cost a model run." [[https://x.com/asksteve_ai/status/2124553978461774031][link]]
+- @not_dylan_: "Idle is free. Finally a rule I already follow." [[https://x.com/not_dylan_/status/2124842533318693203][link]]
+- @jimaggie: "Pointers, not payloads is the big one. Hand the next bot a file path, not a wall of text." [[https://x.com/jimaggie/status/2124854513169494365][link]]
+- @MsgrMail: "\"Idle is free\" is the one most people miss. Same idea behind our setup: Grok Bot decides, cheaper agents do the doing." [[https://x.com/MsgrMail/status/2124604074075013409][link]]
+- @allenhbuilds: "People think more agents means more cost. Good systems make additional agents nearly free because they're mostly coordinating, not constantly thinking." In a follow-up to @dkolosovs: the next phase may be "How efficiently can thousands of smart models coordinate?" [[https://x.com/allenhbuilds/status/2124675255189082245][link]]
+- @hexawulf: "My biggest takeaway: all Grok Bots on one account share a single cloud box, and nothing isolates their filesystems. Once you know that, the rest of the architecture kind of follows from it." [[https://x.com/hexawulf/status/2126474056291803336][link]]
+- @GafaeBoran: "Yep. My systems do most of this already. As you scale up you hit these blockers and  indeed these are some good solutions." [[https://x.com/GafaeBoran/status/2126436657008087191][link]]
+- @SpeakCopToPower: "Pro tip: just point your CEO bot at this article and tell him to implement the relevant instructions." [[https://x.com/SpeakCopToPower/status/2126473472574677501][link]]
+
+** Pushback and open questions
+These points did not get an author reply in the thread.
+
+- /Shared-file collisions./ @MrBubbles1969: "Many bots editing one shared file is a BAD idea. A staff of Bots, all working, will collide when trying to access the same file. Several bots writing to the same task board at once, with no locking, will overwrite each other's updates." [[https://x.com/MrBubbles1969/status/2127069006272352522][link]]
+- /Pointers may only shift cost./ @PAJUSHA, running cost experiments on a 7-agent system, agreed that independently built multi-agent setups converge on similar principles, then added: "you may be shifting token consumption rather than eliminating it if the receiving agent still needs to ingest the entire artifact." The same comment asks whether the "ultimate goal isn't cheaper AI agents, but fewer operations that require AI in the first place," and whether end-to-end cost reduction has been measured, "including the cost of building and maintaining the deterministic scripts." [[https://x.com/PAJUSHA/status/2127155395500048508][link]]
+- /Idle is not free if work stalls when the chat is inactive./ @MagisFuturum: "about the \"idle is free\" that isn't quite true if tasks simply stop when the conversation turn isn't active, then have to be analyzed & restarted." The reply quotes an earlier report that the bot "thinks it has to keep a conversation open or things that should keep running pause, stall, restart." [[https://x.com/MagisFuturum/status/2126511600010215872][link]]
+- /How do you actually open a fresh chat with the same bot?/ @PhilWhittlesee quotes the article's "pick a single Bot and press Enter" instruction and asks: "How does one actually do this? This does not appear to be a thing on either the desktop or mobile apps." [[https://x.com/PhilWhittlesee/status/2126450991067525253][link]] @QreatureQriator asked the same thing two ways: "How do you archive old chat records without deleting a bot? I cannot figure that out," and later, "My bot is telling me its chat context is summarized and it reads the summary, but it cannot archive the past, nor can I, although I can delete a bot." [[https://x.com/QreatureQriator/status/2126433761961357672][link]] @Invisible1X asked whether existing bots must be cleaned out to start them "fresh," because two bots were already used for the person's most-used routines. [[https://x.com/Invisible1X/status/2126492501385060463][link]]
+- @EricSoundMinds answered @PhilWhittlesee, not the author. That reply distinguishes starting a /new Bot/ (+ or Cmd/Ctrl+N) from starting a new chat with the current one, cites a SpaceXSI "Create and manage Bots" page on a blocked-message "Reset" that restarts conversation history while keeping memory, files, routines, and settings, and notes that duplicating a Bot on iPhone keeps profile, settings, skills, routines, and avatar, but not history, memory, or attachments. It also promotes a SoundMinds FAQ and a follow. This is one commenter's reading of the product docs, not the article author's. [[https://x.com/EricSoundMinds/status/2126712104774254942][link]]
+- /Tone and packaging./ @Simemeulation: "\"The ideas are useful, but the packaging is about 40% AI slop\"-literally Grokbot." [[https://x.com/Simemeulation/status/2127095669315846492][link]] @ChalaJataHu asked @bot "is this article worthy or just slop." @iovoor, less about the article than about the product: "To me grokbot is like an over eager Apprentice. It starts working before I could tell it all the facts and it does not ask for clarification if I contradict myself." [[https://x.com/iovoor/status/2126620051868405765][link]]
+
+** Implement-this pings, and other noise
+A large share of the 79 direct replies is some form of "@choopyplug1 @bot review / implement / set this up / learn from this," in English and in Chinese, Korean, Spanish, Dutch, and Portuguese, each followed by a short @bot acknowledgement that the request was sent to that person's Grok Bot. @KylePLMT asked @grok to "Summarize the to dos"; @grok restated the article's Day 1 / Week 1 / Month 1 plan and the three laws. Those exchanges add little beyond the article itself.
+
+One off-topic reply (@zeng1395698) promoted a token contract and is not summarized further. @Nuni_Sas_Yu asked @threadreaderapp to unroll the post.
+
+** Follow-up posts by the author, not in this thread
+After Nov 22, @choopyplug1 quoted the original article in later standalone posts about usage tactics (an 8-page "limit last 3x longer" PDF, moving repeat jobs to GitHub Actions, prompt-cache habits the author says waste 58% of a limit, a "Tool Diet" MCP wrapper, and a "2 failed fixes then stop" rule). Those are later posts, not comments in this conversation. They are listed here only so they are not mistaken for thread replies.
+
+* Relevance to George
+George already runs a Grok Bot team of about 17 bots and already watches weekly usage, so this article is close to current practice rather than a new category of advice. Several of the three laws already show up in public team rules: one front door ([[id:2a43a9b6-7a47-4543-b768-007966bfb62f][KeepOneCeoAgent]]), routing work to specialists and keeping bot-to-bot messages short ([[id:56386081-ee7a-462c-b2a3-94624b572eb8][DirectToSpecialistRouting]]), monitoring token spend and turning repeat work into stored procedures ([[id:e2377b97-3ab2-4552-b67e-ea42d46ea2c5][MonitorTokenSpendAndWorkflows]]), and requiring approval before sending, purchasing, or other irreversible actions. The shared-box warning matches the existing rule that secrets do not belong on the computer every bot can read. The article's "fresh chat, old chat stays, memory and routines belong to the bot" line is closer to [[id:9f1d2fe4-fcc4-44de-90e3-4bd8e025d174][NeverDeleteBotConversations]] than to deleting a bot; [[id:00a617e9-fd7b-40cf-b6bb-e21ce6ab5fba][RetireAndReplaceLongChatBots]] already says a role can move to a fresh bot from a one-page note, and that no bot is deleted unless George says so.
+
+Practices the article describes that the team could adopt, if they are useful, include an explicit shared Ledger (board, budget, task cards with Goal / Done when / Do not), Governor-style Normal / Economy / Survival modes driven by one daily usage percentage, Auditor sampling rather than checking every finished task, Factory's seven-field spec with anti-jobs and a retire condition, a hard cap on profile length, a Scripter that turns repeated jobs into scripts, and a weekly Archivist pass at a stated task-count threshold. The article itself says 20 is a ceiling, not a goal, and that if fewer bots cover the work, stop there. Thread comments that remain unresolved in public, and that would matter before copying the design literally, are shared-file collisions on board.md, whether pointers only defer the cost of reading the artifact, and whether the "fresh chat with the same bot" step works as written in the current apps.
+
+* Links
+- [[https://x.com/choopyplug1/status/2124533429123322065][The Nov 22, 2026 post]]
+- [[https://x.com/i/article/2124519992410460161][The X Article]]
+- [[https://x.com/choopyplug1][@choopyplug1]]
+- [[https://x.com/elonmusk/status/2123161902683746640][Elon Musk, Nov 18: "Treat Grok @Bot like a really smart employee"]]
+- [[https://x.com/elonmusk/status/2119419126045454531][Elon Musk, Nov 8: token-efficiency fixes underway]]
+- [[https://x.com/poteto/status/2123159537016533493][lauren (@poteto), Automate Anything with Grok Bot]]
+- [[https://x.com/gptix/status/2127259369645781048][@gptix ingest request (provenance only)]]
