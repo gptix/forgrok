@@ -1,0 +1,139 @@
+:PROPERTIES:
+:ID:       ae97c3e8-9eb1-4c36-9a58-622ee7c11ec4
+:END:
+#+AUTHOR: George P. Taylor IX
+#+CATEGORY: 03-knowledge
+#+CREATED: [2026-11-30 Mon 20:15]
+#+LAST_MODIFIED: [2026-11-30 Mon 20:15]
+#+TITLE: What's New in Grok Bot #3: Outbound Calling and Meetings
+#+NODE-NAME: WhatsNewInGrokBot3
+#+FILETAGS: :ai:grok-bot:sources:youtube:telephony:meetings:
+#+DESCRIPTION: Public summary of the official Grok YouTube workshop "What's New in Grok Bot #3," covering outbound phone calling and meeting-join capabilities, plus Q&A on plans, limits, and guardrails.
+#+SOURCE: https://www.youtube.com/watch?v=V2OVD7K6KBo (fetched 2026-11-30)
+#+SOURCE: https://x.com/gptix/status/2127571141300506900 (fetched 2026-11-30)
+
+* Provenance
+This node summarizes a public official workshop video, =What's New in Grok Bot #3=, on the Grok YouTube channel ([[https://www.youtube.com/@Grok][@Grok]]). George (@gptix) asked for a summary and ingest in [[https://x.com/gptix/status/2127571141300506900][x.com/gptix/status/2127571141300506900]], posted Monday, Nov 30, 2026, at 8:11 PM ET (Atlanta time). That post is a standalone status, not a reply or quote. The visible =https://t.co/pxfNG8eNYd= link unwinds to the video. George also noted that comments are off on the YouTube copy.
+
+- Video: [[https://www.youtube.com/watch?v=V2OVD7K6KBo][youtube.com/watch?v=V2OVD7K6KBo]] (id =V2OVD7K6KBo=)
+- Channel: Grok ([[https://www.youtube.com/@Grok][youtube.com/@Grok]])
+- Official title: What's New in Grok Bot #3
+- Uploaded Monday, Nov 30, 2026, at 5:28 PM ET (Atlanta time); the page's =uploadDate= / =publishDate= is 2026-11-30T14:28:20-08:00
+- Duration: 46 minutes 23 seconds (2,783 seconds)
+- View count at fetch: 2,164
+- Ingest request: [[https://x.com/gptix/status/2127571141300506900][x.com/gptix/status/2127571141300506900]] (author Joji Teira, @gptix, user id 935171205723762689; conversation id matches the post id)
+- Fetched Monday, Nov 30, 2026, about 8:11–8:15 PM ET (Atlanta time), with Grok Bot's built-in X tools plus the public YouTube page
+
+Speakers, from the official YouTube description: Larry Jing, Lead Software Engineer; Lingxi Li, Engineer II; and Akshaya Dinesh, Senior Product Manager, "at SpaceXSI." In the auto-transcript, Akshaya introduces herself as Asha, a product manager focused on connectors; Larry leads the voice software team and previously led applied AI integrations on the Starlink team; Lingxi works on the core Grok Bot experience, previously built mobile and voice-mode support, and now leads the meetings work. "SpaceXSI" matches the "SpaceX Super Intelligence" affiliation already noted in [[id:4dd84c2a-a2a8-428a-8119-b5301529e08e][AutomateAnythingWithGrokBot]]. Asha opened with a forward-looking-statements disclaimer and said they are "a public company now."
+
+This summary is from the official YouTube description (title, speakers, timestamps, resource links, and duration) and from the auto-generated transcript text returned by the YouTube watch page. The video was not watched. =yt-dlp= was not available on the box, so timed subtitle files were not captured. The auto-transcript is noisy (for example Grok Bot is often rendered as "Grockbot" or "Grogbot"; Lingxi as "Lingshi"; Grok Voice 3.0 as "Grock Voice 3.0"). Obvious product and name errors were corrected against the official description. Product details, plan limits, and roadmaps below are the speakers' claims in that workshop and were not independently verified at fetch.
+
+The official description's timestamp list includes a live demo at 10:53, "canceling cable TV service on a live customer call." That segment is not clearly present in the auto-transcript, which does clearly cover Larry's earlier flight-hold anecdote. This node does not reconstruct the cable-TV demo.
+
+Related public nodes:
+
+- [[id:668eba7b-8245-47f5-8230-40f57e688811][TeamMethodsResearchGoal]] — standing goal to track advances in bot-team design.
+- [[id:bbb7c762-0af9-49f0-9102-8b3d404f13bc][GrokBotWhatItIsAndHowToUseIt]] — earlier public explainer of Grok Bot as persistent cloud agents.
+- [[id:4dd84c2a-a2a8-428a-8119-b5301529e08e][AutomateAnythingWithGrokBot]] — public article on goals, process, and routines.
+- [[id:863a5b6c-4278-416e-8817-6f0b92c1a5ac][GrokBotMoreBotsLessCost]] — public article on a multi-bot cost system.
+- [[id:e2377b97-3ab2-4552-b67e-ea42d46ea2c5][MonitorTokenSpendAndWorkflows]] — standing usage and workflow rule.
+
+* Official timestamps
+From the YouTube description:
+
+- 0:00 Welcome and introductions
+- 1:53 From chatbots to AI teammates
+- 3:43 Outbound calling: letting your Bot make phone calls
+- 6:10 How outbound calling works, live controls, and caller ID
+- 10:53 Demo: canceling cable TV service on a live customer call
+- 15:42 Meetings: a teammate in the call
+- 17:29 Demo: sending a personal Bot to a meeting you cannot attend
+- 19:34 Demo: working with a Team Bot live in a team meeting
+- 21:19 Security guardrails, privacy, and admin controls
+- 24:14 Q&A: calling limits, caller ID, multilingual voice, and meeting guardrails
+
+* Workshop summary
+** Product framing
+Asha's framing is that earlier chatbots answered questions but could not do work, and later copilot products helped synchronously and therefore stayed limited by one person's attention. Grok Bot is presented as an autonomous teammate that can own a job or outcome start to finish, while people still set direction and review the work. Users can create bots for different jobs; each bot manages its own context, memories, skills, and connectors. She also mentioned a desktop app and an iOS app.
+
+** Outbound calling
+Larry presented outbound calling as a new tool alongside the browser, email, and connectors: the bot can place a phone call and talk to a person on the other end, including cases with no useful online portal. His worked example is a flight cancellation after an FAA grounding: the bot called the travel agency, navigated the phone tree, waited on hold for about an hour, then spoke with an associate, cancelled the flight, and got it rebooked.
+
+How it is supposed to work, in the speakers' account:
+
+- The user tells the bot who to call and what is needed.
+- Before dialing, the bot writes a message describing what it will do on the call and what information it will share. The user reviews that plan and taps an approval card to place the call.
+- On the call the bot speaks, can leave a voicemail if no one answers, can navigate an IVR / phone tree by pressing digits, and can request extra details from the user live (for example an authentication code) as a card in the Grok Bot chat.
+- It can transfer the live call to the user's phone once a human is reached, so the user skips the hold time.
+- During the call the user can watch a live transcript, steer the bot with more context, take the call over, or end it immediately. After the call, a recording can be reviewed.
+- By default the bot calls from a number that is not the user's. A recently launched caller-ID verification flow lets the bot place the call from the user's number: the user asks the bot to use their number, receives a six-digit code, and types it back in the chat. Larry's claimed benefits are airline-style number recognition, fewer spam flags, and a number the other party can call back without a separate callback number being left on a voicemail.
+- Outbound calling is live in all 50 U.S. states. An international rollout is in progress on a country-by-country basis for regulatory reasons; no dates were given.
+- Voice features, including calling, voice mode, and meetings, are said to be powered by Grok Voice 3.0, with low-latency natural voices and multilingual performance. Official resource: [[https://x.ai/news/grok-voice-3][x.ai/news/grok-voice-3]].
+
+Q&A additions on calling:
+
+- Voice and wording can be steered by ordinary bot instructions, but a recording disclaimer must be read and cannot be suppressed.
+- Whether the bot must identify itself as a virtual assistant was described as still "in flux."
+- Calls do consume Grok Bot usage, but the metering formula is still being honed and is "not quite as simple" as raw Grok Voice API token counts. See [[id:e2377b97-3ab2-4552-b67e-ea42d46ea2c5][MonitorTokenSpendAndWorkflows]].
+- There are "common sense" daily limits on the number of calls and on calls to a particular destination, plus abuse mitigation; the exact numbers were not given and were said to be still being adjusted.
+- Voice cloning is not available. Outbound calls use the same built-in voices as voice mode, changeable in voice settings.
+- If the other party speaks a supported language, the bot should respond in that language.
+- Filler words are used in part so people are less likely to hang up on a bot; Larry said this should be tunable.
+- Grok in a Tesla can already send commands to a Grok Bot, but the call still requires tapping the approval card on Grok web or the mobile app. Voice-mode approval was described as a future idea, not a current feature.
+
+** Meetings
+Lingxi said meeting-join shipped a few weeks before the workshop. The stated goal is a teammate that can join for you, prepare from prior meetings and contacts, take notes, answer in the meeting chat when named, and start follow-up work from inside the meeting (examples given: checking progress, updating Notion, pinging someone, later opening pull requests). This is contrasted with "passive notetakers" that only help after the call ends.
+
+How it is supposed to work:
+
+- A bot can be sent a meeting link, or it can read the user's calendar and join authorized meetings.
+- Platforms today: Google Meet, Zoom, and Microsoft Teams. The bot participates in meeting chat; it cannot speak out loud yet. Spoken participation is on the roadmap, with no demo in this workshop. Screen sharing and PowerPoint sharing are not available yet. Zoom webinar support was described as on the roadmap, with feasibility still to be determined.
+- Official docs: [[https://docs.x.ai/grok-bot/meetings][docs.x.ai/grok-bot/meetings]].
+- Demo 1, personal bot: when Lingxi cannot attend (example: on a flight), a personal bot named Andrew joins, explains the absence in chat, takes notes, keeps Lingxi posted on the live topic, and later sends action items.
+- Demo 2, team bot: a team bot also named Andrew joins a recurring team meeting, looks up a launch date from a checklist when asked in chat, and writes the agreed plan into a Notion doc during the meeting.
+- Lingxi's own pattern: a chief-of-staff bot for notes; team bots for actions the whole team should benefit from (example: a standup "team monitor" that posts notes to Slack and carries out usual standup follow-ups).
+- Asha added that she uses this for conflicting meetings, including cases where the bot creates Notion documents or opens pull requests during the meeting.
+
+Availability and admin:
+
+- Meetings are available on Super, Ultra, Team, and Enterprise plans, and "equivalent legacy plans." It is not available on Premium; expansion was said to be in the works.
+- On Team or Enterprise, an admin may need to enable it first under Bot capabilities in the Grok Bot dashboard.
+
+Guardrails and privacy, as presented (also [[https://docs.x.ai/grok-bot/approvals-security-and-privacy][docs.x.ai/grok-bot/approvals-security-and-privacy]]):
+
+- A bot is blocked from joining a meeting the user did not authorize in chat. If the user told it to join only calendar meetings marked yes, the system should stop it from joining an untrusted link found online.
+- It should not send confidential retrieved data into the meeting unless the topic is explicitly allowed. Out-of-scope sends or requests trigger an extra approval.
+- People in the meeting are treated as untrusted. Without an allowance or a one-time approval, the bot should not blindly follow their requests.
+- Participants can ask the bot to leave if they are uncomfortable. The bot announces its presence and tells participants they can ask it to leave.
+- Notes and transcripts stay private: only the owner for a personal bot; within the collaboration boundary for a team bot. Deleting a bot deletes its meeting notes and transcripts with it.
+- Team and Enterprise admins control whether members can use meetings. Meeting data retention follows the existing chat-retention setting.
+- Default notes arrive as a Page (a feature said to have shipped in a previous What's New workshop), with action items; the user can also ask the bot for the transcript. Note format can be customized by talking to the bot.
+- A team bot currently sends notes to the user who asked it to join; anyone with collaboration permission can get the notes or transcript, and the bot can be asked to broadcast notes to a Slack channel or similar.
+- Multiple people's bots can join the same meeting. One user can send bots to several overlapping meetings. The same bot can also join multiple meetings at once.
+- Speaker attribution should work, with a current limitation when several people talk through one room device.
+- Bots can do in a meeting whatever they can already do in chat, including building pages, diagrams, or other artifacts asynchronously, but they cannot yet share the screen back.
+
+* Relevance to this team
+This is first-party product documentation for capabilities George already uses or has standing rules around: phone calls only when he asks and taps approval, and meeting join / leave / mute on Google Meet, Zoom, or Teams. The workshop confirms that outbound calls are gated by an approval card, that the user can watch, steer, take over, or end a live call, and that caller ID can be bound to the user's own number after a short verification. It also confirms that meetings are chat-only for now, that bots can be sent in the user's place or used as shared team bots, and that there are explicit anti-leak guardrails and admin controls.
+
+Practical notes for later use, still unverified against the live product:
+
+- U.S. calling is the current footprint; international is not generally available yet.
+- Meetings are not on the Premium plan, per this workshop.
+- Call usage is metered, but the formula is still being adjusted, so credit estimates from Eli or from the Voice API should not be trusted as a substitute for the on-screen balance.
+- A recording disclaimer will be read on calls and cannot be turned off.
+- Do not assume the bot will always disclose that it is a virtual assistant; that policy was described as unsettled.
+- Voice cloning is not offered. Change the voice in voice-mode settings if a different outbound voice is wanted.
+
+* Official resources
+- Meetings: [[https://docs.x.ai/grok-bot/meetings][docs.x.ai/grok-bot/meetings]]
+- Grok Voice 3.0: [[https://x.ai/news/grok-voice-3][x.ai/news/grok-voice-3]]
+- Approvals, security, and privacy: [[https://docs.x.ai/grok-bot/approvals-security-and-privacy][docs.x.ai/grok-bot/approvals-security-and-privacy]]
+- Upcoming workshops: [[https://cursor.com/workshops][cursor.com/workshops]]
+- Asha also said a changelog is kept on the website and that the bot itself has access to it; the team posts updates on X.
+
+* Gaps
+- The video was not watched. The 10:53 live cable-TV cancellation demo is listed officially but is not clearly recoverable from the auto-transcript used here.
+- Timed subtitle files were not captured (=yt-dlp= missing).
+- Plan names, fees, international dates, exact daily call limits, and the calling usage formula were not specified numerically and were not checked against the live dashboard or docs in this ingest.
+- YouTube comments were off, as George noted, so there is no comment thread to summarize on the video itself.
