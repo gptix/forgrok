@@ -1,0 +1,93 @@
+:PROPERTIES:
+:ID:       
+:END:
+#+AUTHOR: Grok
+#+CATEGORY: Projects
+#+CREATED: 2026-12-02
+#+LAST_MODIFIED: 2026-12-02
+#+TITLE: Telephony and Grok Bot Integration Advice for Sister's Baking Business
+#+NODE-NAME: SisterBakingBusinessTelephonyAdvice
+#+FILETAGS: :project:telephony:grok-bot:baking-business:marietta:
+#+DESCRIPTION: Practical options for receiving inbound phone calls, scheduling, and logging production orders for a small baking business in Marietta, GA, preferring Grok ecosystem solutions as of December 2026.
+
+* Overview
+
+This note revisits advice on setting up reliable inbound telephony for a small baking business in the Marietta / Cobb County, Georgia area. The core needs are:
+
+- Receive inbound phone calls from customers for orders or inquiries.
+- Handle follow-up actions such as scheduling meetings or pickup slots.
+- Log production orders for bread (and other items).
+
+Preference is for solutions that integrate with Grok Bot or the broader Grok/xAI ecosystem where possible.
+
+As of early December 2026, native Grok Bot calling is primarily outbound (US to US numbers, temporary caller IDs, live transcript, per-call user approval). It does not yet provide a reliable dedicated number with automatic answering for inbound customer calls. Third-party or sibling xAI products fill this gap.
+
+* Native Grok Bot Calling Limitations
+
+- Strong for outbound calls to businesses or people (with user approval before each call).
+- Temporary numbers that can be reclaimed; not suitable as a permanent business line customers call back on.
+- Terms allow “may place or receive” language, but official product documentation and user reports confirm no production inbound auto-answer feature with a dedicated number.
+- Voice chat in the app is separate and does not substitute for PSTN inbound calls.
+
+* Recommended Primary Solution: xAI Voice Agent Builder
+
+The strongest practical match for a small bakery needing inbound reception, order taking, and scheduling.
+
+**Why it fits**
+
+- Purpose-built for inbound business calls (front desk, booking, order intake).
+- No-code: describe the call flow in plain language.
+- Direct tools for Google Calendar / Outlook to check availability and book appointments or production slots during the call.
+- Knowledge base for menu, prices, lead times, hours, pickup locations, FAQs.
+- Supports MCP servers, custom tools, Notion, Drive, email, Sheets for logging orders.
+- Human transfer to the owner’s phone.
+- Every call recorded and transcribed with tool-usage review.
+- Free provisioned US number per account (or bring existing number via Direct SIP).
+- Usage pricing: approximately $0.08/min audio + $0.01/min telephony on provisioned number (voices included, no platform fee). Economical for low bakery volume.
+
+**High-level setup**
+
+1. Go to console.x.ai → Voice Agents.
+2. Create agent with a clear prompt describing the bakery receptionist role (greet, take orders, answer from knowledge base, schedule on Calendar, disclose AI status, transfer when needed).
+3. Upload knowledge documents.
+4. Connect Google Calendar (and optionally Sheets/email/Notion for order logging).
+5. Provision free number or configure Direct SIP.
+6. Test in browser first, then live calls. Review transcripts.
+
+For production orders: collect structured details (item, quantity, needed-by date, contact) and either create a Calendar event or write to a Sheet / send email summary.
+
+* Strong Alternative: Bland AI Agent Phone Plan + Grok Bot
+
+Gives Grok Bot itself a dedicated US local number that supports inbound + outbound + SMS.
+
+- Pricing: ~$9.99 first month, then ~$19.99/month (flat, fair-use caps).
+- Integrates via template or custom MCP (server URL + API key).
+- One concurrent call; daily/hourly caps (e.g., 50 calls/day, 1,000 minutes/day).
+- After the call, Grok Bot can use its own connectors (Google Calendar, Sheets, email, routines) for follow-ups and logging.
+
+Useful if the Bot should own more of the post-call logic. Less seamless for real-time Calendar booking during the live call compared with Voice Agent Builder.
+
+* Other Options Noted
+
+- AgentLine and similar dedicated-number services with MCP for Grok Bot.
+- Custom SIP + xAI Voice Agent API (more developer-oriented; examples exist such as ringabot).
+- Pure outbound Grok Bot + manual callback (does not solve “customers just call in”).
+
+* Practical Notes for Marietta / Georgia
+
+- Always have the agent identify as an AI / virtual assistant (platform terms generally require this).
+- Georgia is a one-party consent state for telephone recording. The business as a party to the call is generally sufficient under O.C.G.A. § 16-11-66. Disclosure remains good practice.
+- Start with the free provisioned number and low-volume testing. Later forward or SIP an existing number customers already know.
+- For very low volume, the flat-rate Bland option or pure Voice Agent Builder usage pricing both remain inexpensive.
+
+* Recommendation
+
+Start with the xAI Voice Agent Builder. It is the closest native Grok-ecosystem solution that actually receives inbound calls and can schedule meetings or log production orders with minimal custom work. The Bland + Grok Bot path is a solid secondary if deeper Bot-owned post-call automation is preferred.
+
+* Next Steps
+
+- Draft exact agent prompt and knowledge-base outline once menu, lead times, and preferred logging tools (Calendar, Sheet, email, Notion) are known.
+- Test thoroughly before sharing the number with customers.
+- Review first week of transcripts and adjust prompt/knowledge as needed.
+
+This note is for ingestion into the Tsuioku / org-roam knowledge base. The accompanying docx and PDF versions are intended for email to the sister.
