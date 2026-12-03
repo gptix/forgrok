@@ -40,6 +40,7 @@
 - 2026-11-27: Friday librarian audit, then a public filing batch. `AutomateAnythingWithGrokBot` (a public summary of lauren's @poteto X Article) was added, and its team-commentary section was later rewritten so it names no team internals. Public rule nodes were filed: `NoAdsAnalyticsOrObsidianConnector`, `NeverDeleteBotConversations` (TR-2026-11-20-2), and `PublicBotTemplatesNeedFelixAndGeorge`.
 - 2026-11-27: The three `00-inbox/` drops were filed as summary nodes (`KarpathyLlmWikiDiscussionOctNov2026`, `DoAnythingPi5HermesResearchBrief2026`, `DoAnythingLowUpfrontBusinessResearch2026`), with each unedited original moved out of `00-inbox/`. The video-series task list was filed at `03-projects/TsuiokuPresentation/VideoSeriesTasks.org`. The librarian test-question set was frozen at `00-meta/TsuiokuLibrarianTestQuestions.org`. Side branches `lisbet/status-2026-10-27` and `local-side` are unchanged (open item 14).
 - 2026-11-29: T470s static hostname changed from `omarchy` to `st-pancras-station` (pretty name "St Pancras Station") on 2026-11-28/29. The Tailscale device name is still `omarchy`.
+
 ---
 
 ## 1. Withnail / Hermes (hermes-pi)
@@ -63,7 +64,7 @@ Last documented state (stale: not re-verified since 2026-08-31; flagged 2026-10-
 - Sync hub: GitHub `gptix/forgrok` `main`, remote name `github-side`. Do not rsync `local-side` between laptops
 - Procedure: `02-infrastructure/procedures/TsuiokuTwoMachineSync.org`
 - T470s Emacs cutover: `03-projects/omarchy/Emacs-to-Omarchy/T470sEmacsOmarchySetup.org` (commit `dba3b9e`)
-- Numbered structure is authoritative in **STRUCTURE.md** STRUCTURE aligned 2026-09-25.)
+- Numbered structure is authoritative in **STRUCTURE.md** (STRUCTURE aligned 2026-09-25.)
 - Orientation layer: BOOT.md + STATUS.md cutover pulse 2026-09-17
 - **Roemmele essay ingest pipeline mature**
   - *Paused 2026-10-29:* the old flow pushed mechanical files (HTML + md + images) first. Full essay text is no longer pushed to this public repo; summaries in our own words plus links only (proposed rule node CopyrightedSourcesSummaryOnly)
