@@ -2,7 +2,7 @@
 
 Personal knowledge base and working repository for collaboration with Grok, local agents (Withnail / Hermes), and high-protein source material.
 
-The knowledge base is called **Tsuioku** (追憶 — recollection). This GitHub repository is the remote mirror. The canonical working copy lives on the X230 at `~/local-side/`.
+The knowledge base is called **Tsuioku** (追憶 — recollection). This GitHub repository is the remote mirror. The canonical working copy lives on the T470s (`st-pancras-station`) at `~/local-side/`; the X230 is a second working copy that pulls from here.
 
 ## Quick orientation
 
@@ -31,7 +31,7 @@ The knowledge base is called **Tsuioku** (追憶 — recollection). This GitHub 
 
 ## Working copy
 
-Changes are made on the X230, committed in small logical units, and pushed here.
+Changes are made on the T470s canonical copy, committed in small logical units, and pushed here.
 
 ## Related systems
 

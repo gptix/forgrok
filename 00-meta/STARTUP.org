@@ -19,7 +19,7 @@ It records naming decisions, preferred file metadata, the automated Grok → fil
 - Primary name: **Tsuioku** (ついおく / 追憶)
 - Meaning: recollection, reminiscence
 - Previous aliases (kept for historical reference only): Tsuioku/groki, Joji-Grok, forgrok, groki
-- Canonical local working copy: =~/local-side/= on the X230
+- Canonical local working copy: =~/local-side/= on the T470s (=st-pancras-station=); the X230 is a second working copy synced via GitHub
 - Remote: GitHub gptix/forgrok
 
 * Required Metadata for New Files Entering via Automated Workflow
@@ -87,7 +87,6 @@ Top-level areas in current use (see STRUCTURE.md for the full tree):
 - =03-knowledge/= — non-project slices (transcripts)
 - =03-projects/= — active projects, including =TsuiokuPresentation/=
 - =04-sources/= — curated high-protein external content
-- =05-wiki/= — wikified views and graphs
 - =06-raw/= — unprocessed material
 - =07-sessions/= — session exports and VK summaries
 - =08-skills/= — reusable skills
