@@ -10,7 +10,7 @@ Use `08-skills/InspectGitHubState.org` for any later claim about what is or is n
 
 **Read first, update after.** Every agent (a plain Grok chat or a Grok Bot) reads this file and **STATUS.md** before working, and proposes a STATUS.md update after significant work (Tsuioku's version of pinned project pages). Everything needed is in this public repo; no access to any bot's computer is assumed.
 
-**Last updated:** 2026-11-02
+**Last updated:** 2026-12-02
 
 ---
 
@@ -60,17 +60,19 @@ Structural changes are made on the T470s canonical copy, committed in small logi
 
 **Detailed living snapshot:** **STATUS.md**
 
-High-level summary (2026-11-02):
+High-level summary (2026-12-02; STATUS.md is the detailed word):
 
 - **Canonical KB host is the T470s.** X230 is a second working copy. Sync is git via `github-side` only. `main` was rewritten 2026-10-29 (source cleanup); re-sync older clones before committing (see STATUS.md).
 - T470s Emacs (`~/.config/emacs/init.el`) has Magit (`C-c m`) and `C-c n F` via `forgrok-org-helpers.el`. `gh` auth as `gptix` works on the T470s. Cutover note: `03-projects/omarchy/Emacs-to-Omarchy/T470sEmacsOmarchySetup.org`
-- **Grok Bot team** (since 2026-10-09) led by Gregorio; Lisbet runs a daily standing-instruction and public-versus-private audit (`TsuiokuLibrarianBotPlan`).
+- **Grok Bot team** (since 2026-10-09) led by Gregorio; Lisbet runs a push-triggered check plus a Friday full audit (`TsuiokuLibrarianBotPlan`). The methods-research bot was renamed Mytis → Myrtis (2026-11-19). A consulting-desk bot, Connor, was added 2026-11-24 for local-business practice work.
 - Withnail / Hermes on hermes-pi: status unverified as of 2026-11-02 (last documented operational 2026-08-31; newest baseline in repo 2026-07-28, Hermes 0.19.0).
 - Numbered knowledge-base layout is authoritative in STRUCTURE.md
-- **Skill System** under `08-skills/`. Live skills: CaptureLessonLearned, CreateNewSkill, GenerateTsuiokuNodeText, InspectGitHubState, PiWhisperTranscription, RubyResearchLoop, SkillsIndex, UpdateProjectStatus, VoightKampffSessionClose. Grok Bot team workflow skills (outside the repo): tsuioku-node-proposal (draft nodes in finalize-helper format), tsuioku-file-intake (place and dedupe `00-inbox` drops), tsuioku-two-machine-sync-checklist (Magit sync checklist)
+- **Skill System** under `08-skills/`. Live skills: CaptureLessonLearned, CreateNewSkill, GenerateTsuiokuNodeText, GrokBotRocksLocalCatalog, InspectGitHubState, PiWhisperTranscription, RubyResearchLoop, SkillsIndex, UpdateProjectStatus, VoightKampffSessionClose. Grok Bot team workflow skills (outside the repo): tsuioku-node-proposal (draft nodes in finalize-helper format), tsuioku-file-intake (place and dedupe `00-inbox` drops), tsuioku-two-machine-sync-checklist (Magit sync checklist)
 - Voight-Kampff Protocol is at **v4.1+**; the executable skill is the source of truth
 - **Read Multiplex / Roemmele summaries:** this public repo holds only our own summaries, indexes, and links. Full copyrighted essays are never committed here (cleanup 2026-10-29). Essays 001–008 processed; 009+ continue as summaries plus links
 - Private AI Agent Consulting underway (Atlanta professional-services segments drafted 2026-08-22)
+- 2026-11-27 filing batch: Friday librarian audit, public rule nodes, three `00-inbox/` drops filed as summary nodes, video-series task list, frozen librarian test-question set (see STATUS.md)
+- `03-projects/tate-city-bakes/` added for the family bakery project (incl. 2026-12-02 telephony advice node in `03-projects/`)
 - EmacsObsidianSkin project initiated 2026-08-23
 - Tarot Today identification MVP lives on Hugging Face; paid-vision retest still blocked on OpenRouter credits as of last STATUS pulse
 - T470s batteries and speakers replaced 2026-09-14 (physical work done; Omarchy live-spec inventory still light)

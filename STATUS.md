@@ -87,6 +87,7 @@ Live skills under `08-skills/` (disk + this STATUS; SkillsIndex must match):
 - CaptureLessonLearned
 - CreateNewSkill
 - GenerateTsuiokuNodeText
+- GrokBotRocksLocalCatalog (listed in SkillsIndex; added to this list 2026-12-02)
 - InspectGitHubState (added 2026-08-24; was missing from SkillsIndex)
 - PiWhisperTranscription
 - RubyResearchLoop
