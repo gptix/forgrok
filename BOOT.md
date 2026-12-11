@@ -72,7 +72,7 @@ High-level summary (2026-12-02; STATUS.md is the detailed word):
 - **Read Multiplex / Roemmele summaries:** this public repo holds only our own summaries, indexes, and links. Full copyrighted essays are never committed here (cleanup 2026-10-29). Essays 001–008 processed; 009+ continue as summaries plus links
 - Private AI Agent Consulting underway (Atlanta professional-services segments drafted 2026-08-22)
 - 2026-11-27 filing batch: Friday librarian audit, public rule nodes, three `00-inbox/` drops filed as summary nodes, video-series task list, frozen librarian test-question set (see STATUS.md)
-- `03-projects/tate-city-bakes/` added for the family bakery project (incl. 2026-12-02 telephony advice node in `03-projects/`)
+- `03-projects/tate-city-bakes/` added for the family bakery project
 - EmacsObsidianSkin project initiated 2026-08-23
 - Tarot Today identification MVP lives on Hugging Face; paid-vision retest still blocked on OpenRouter credits as of last STATUS pulse
 - T470s batteries and speakers replaced 2026-09-14 (physical work done; Omarchy live-spec inventory still light)
