@@ -1,0 +1,145 @@
+#+PROPOSED_PATH: ~/local-side/03-projects/ford-escape-2013/FordEscape2013FrontSuspensionParts.org
+#+COMMIT_MSG: Add Ford Escape 2013 front suspension parts sourcing table
+############ THIS LINE AND ALL ABOVE WILL BE DELETED, WITH NEW :PROPERTIES: DRAWER STARTING AT VERY BEGINNING OF FILE ###################
+#+AUTHOR: George P. Taylor IX
+#+CATEGORY: 03-projects
+#+CREATED: [2026-12-04 Fri 17:52]
+#+LAST_MODIFIED: [2026-12-05 Sat 12:48]
+#+TITLE: Ford Escape 2013 Front Suspension Parts
+#+NODE-NAME: FordEscape2013FrontSuspensionParts
+#+FILETAGS: :ford-escape:suspension:parts:sourcing:
+#+DESCRIPTION: Living sourcing table for front suspension parts (strut assemblies, loaded knuckles) on the 2013 Ford Escape (Titanium, 2.0L EcoBoost, AWD).
+
+* Vehicle
+
+| Field               | Value                                             |
+|---------------------+---------------------------------------------------|
+| Year / Make / Model | 2013 Ford Escape                                  |
+| Trim                | Titanium                                          |
+| Engine              | 2.0L EcoBoost, 4-cylinder, 240 hp                 |
+| Drive               | AWD                                               |
+| Assembly plant      | Louisville, Kentucky                              |
+| VIN                 | on file in the private =ford-escape-2013= project |
+
+* Parts Table
+
+Prices verified 2026-12-04 (America/New_York). **All prices are per side, in
+USD.** The Total row is computed by the =#+TBLFM:= line under the table — put
+the cursor anywhere in the table and press =C-c C-c= to recalculate it.
+
+The price cells hold plain numbers on purpose: org re-parses the text of every
+cell a formula references, so a leading dollar sign makes it read =$96= as a
+field reference and the formula fails with "Invalid field specifier". Currency
+is stated in the column header instead.
+
+| Item name                  | manufacturer | SKU    | position    | price (USD) | Vendor    |
+|----------------------------+--------------+--------+-------------+-------------+-----------|
+| MONROE Quick-Strut 172619  | MONROE       | 172619 | Front Left  |       96.79 | Rock Auto |
+| MONROE Quick-Strut 172618  | MONROE       | 172618 | Front Right |      101.79 | Rock Auto |
+| APWI FD2230 Loaded Knuckle | APWI         | FD2230 | Front Left  |      120.79 | Rock Auto |
+| APWI FD2231 Loaded Knuckle | APWI         | FD2231 | Front Right |      120.79 | Rock Auto |
+| Total                      |              |        |             |      440.16 |           |
+#+TBLFM: @>$5=vsum(@2$5..@-1$5);%.2f
+
+* Pair Totals
+
+| Part type             | Left SKU | Right SKU | Pair total (USD) |
+|-----------------------+----------+-----------+------------------|
+| Front strut assembly  | 172619   | 172618    |           198.58 |
+| Loaded knuckle (APWI) | FD2230   | FD2231    |           241.58 |
+
+* Strut Fitment Notes
+
+- Front struts on this car are **side-specific**: =172619= is front left
+  (driver), =172618= is front right (passenger). A pair means one of each.
+- MONROE Quick-Strut parts are **loaded assemblies** — strut, coil spring,
+  mount, bearing, boot and bumper pre-assembled, so no spring compressor is
+  needed. Covered by Monroe's limited lifetime warranty.
+- **KYB is the one brand that publishes a separate AWD front pair for this car**:
+  =SR4609= (right) and =SR4610= (left) are AWD; =SR4600= / =SR4601= are FWD only.
+  Confirm drivetrain in the vendor's own fitment tool before ordering any brand.
+- Rock Auto path: Suspension -> Shock / Strut & Coil Spring Assembly.
+- Get a front-end alignment after replacement; strut work changes camber.
+
+* Loaded Knuckle Notes
+
+- A **loaded knuckle** is the knuckle (spindle) pre-assembled with the wheel hub,
+  bearing, backing plate / dust shield, snap ring and axle nut — it replaces the
+  whole corner instead of pressing a new bearing into the old knuckle.
+- **Front knuckles are NOT drivetrain-split on this car**, unlike the struts:
+  MOOG lists =LK143= / =LK144= as fitting the 2013-2019 Escape, FWD or AWD.
+- **Detroit Axle does not make a front steering knuckle for the 2013 Escape.**
+  Its =KA698401= / =KA698414= knuckles fit the 2008-2012 generation — do not
+  order those for this vehicle.
+- OEM **bare knuckles** (no hub) at FordPartsGiant: =CV6Z-3K185-B= passenger side
+  $379.40; =CV6Z-3K186-B= driver side $514.14. The loaded assemblies are usually
+  the better buy — see "Individual Parts vs Loaded Knuckle" below.
+- Salvage: used OEM front spindle knuckles for this generation run about $35-100
+  at yards (Car-Part.com, eBay).
+- Rock Auto path: Brake & Wheel Hub -> Wheel Bearing, Hub & Knuckle Assembly.
+- Higher-tier knuckle brands were priced on 2026-12-04 and are deliberately not
+  listed in the table above.
+
+* Individual Parts vs Loaded Knuckle
+
+Prices verified 2026-12-04 (America/New_York). Per front corner, USD. The
+"individual parts" route means buying the bare knuckle, hub and bearing
+separately; the "loaded knuckle" route buys the corner pre-assembled.
+
+| Route                          | Per corner (USD)    | Pair (USD) |
+|--------------------------------+---------------------+------------|
+| Individual parts, mixed AM/OEM | 277.71 R / 568.71 L |     846.42 |
+| Individual parts, all OEM      | 547.29 R / 682.03 L |    1229.32 |
+| Loaded knuckle, APWI           | 120.79              |     241.58 |
+| Loaded knuckle, MOOG           | 224.79 / 229.79     |     454.58 |
+| Loaded knuckle, OEM            | 637.52 / 509.96     |    1147.48 |
+
+- **The individual route forces OEM bare knuckles.** No cheap aftermarket bare
+  knuckle exists for this car: Rock Auto's knuckle category holds two Motorcraft
+  parts (=MEF163= right $309.99 / =MEF164= left $425.79) plus one VAICO
+  (=V252486=, right side only, $134.79). You then still buy the hub and bearing.
+- An **APWI loaded knuckle (120.79) costs less than the bare Motorcraft hub
+  alone (123.79)** — the knuckle and bearing come free. A **MOOG loaded knuckle
+  (224.79) is 85.20 under the bare Motorcraft knuckle (309.99)**, again with hub
+  and bearing included.
+- The individual route needs a **hydraulic press** — the bearing presses into
+  the knuckle and the hub presses into the bearing — plus a new snap ring
+  (=CV6Z-7059-A= 9.55), hub snap ring (=CV6Z-3K050-A= 3.42) and axle retainer
+  (=CV6Z-3B477-A= 3.40). The loaded knuckle bolts on with hand tools.
+- OEM front bearing =CV6Z-1215-A= is **currently unavailable from Ford**
+  ("manufacturer supply shortage") — a real supply risk if you commit to the
+  individual route and then cannot buy the one part you need.
+- **The knuckle has no bushings.** Front bushings live in the control arm and
+  the sway bar and are bought separately on either route, so they do not affect
+  this choice: about 45-63 per side for bushings alone (control arm forward
+  ~10-16 each, rearward ~33-39 each, plus a ~4-15 sway bar pair), or 62-168 per
+  side for complete lower arms with the bushings and ball joint already fitted.
+  Ford does not sell the front control arm bushings separately, only the arm.
+- **Quality:** MOOG at 454.58/pair is the quality-for-money pick. APWI and GSP
+  at about 121 each are budget brands, and the bearing is the part that fails —
+  not the casting.
+- FordPartsGiant's group page lists =CV6Z-3K186-B= at $514.14 while the
+  single-part page shows $523.98; the group-page figure is used in the table.
+
+* Open Items
+
+- [ ] Confirm the OEM numbers against the VIN at a Ford dealer counter:
+  struts =CV6Z-18124-G= left / =CV6Z-18124-H= right (Ford splits that part by
+  wheel size, and the Titanium ran 19-inch wheels).
+- [ ] Add rear shock / strut numbers to the table.
+- [ ] Add strut mount and bearing kit, sway bar links, and alignment cost.
+
+* Sources
+
+- Rock Auto, strut assemblies — https://www.rockauto.com/en/catalog/ford,2013,escape,2.0l+l4+turbocharged,1503982,suspension,shock+/+strut+&+coil+spring+assembly,15174
+- Rock Auto, loaded knuckles — https://www.rockauto.com/en/catalog/ford,2013,escape,2.0l+l4+turbocharged,1503982,brake+&+wheel+hub,wheel+bearing+/+hub+/+knuckle+assembly,10923
+- KYB Strut-Plus AWD split (owner report, 2013 Titanium) — https://www.fordescape.org/threads/kyb-strut-plus.120217/
+- MOOG LK143 / LK144 fitment, FWD or AWD — https://autonationparts.com/parts/moog-moog-lk143-front-left-suspension-knuckle-assembly-for-ford-escape-lk143
+- Rock Auto, bare front knuckles — https://www.rockauto.com/en/catalog/ford,2013,escape,2.0l+l4+turbocharged,1503982,steering,knuckle,7496
+- Rock Auto, front wheel bearings — https://www.rockauto.com/en/catalog/ford,2013,escape,2.0l+l4+turbocharged,1503982,brake+&+wheel+hub,wheel+bearing,1672
+- Rock Auto, front wheel hubs — https://www.rockauto.com/en/catalog/ford,2013,escape,2.0l+l4+turbocharged,1503982,brake+&+wheel+hub,wheel+hub,7632
+- Rock Auto, control arm bushings — https://www.rockauto.com/en/catalog/ford,2013,escape,2.0l+l4+turbocharged,1503982,suspension,control+arm+bushing,7532
+- Rock Auto, sway bar bushings — https://www.rockauto.com/en/catalog/ford,2013,escape,2.0l+l4+turbocharged,1503982,suspension,sway+bar+bushing,7624
+- Rock Auto, front lower control arms — https://www.rockauto.com/en/catalog/ford,2013,escape,2.0l+l4+turbocharged,1503982,suspension,control+arm,10401
+- FordPartsGiant, Front Knuckle and Hub (2013 Escape) — https://www.fordpartsgiant.com/parts-list/2013-ford-escape/chassis/front_knuckle_and_hub.html
+- FordPartsGiant, Front Susp.Arms/Stabilizer/X-Member (2013 Escape) — https://www.fordpartsgiant.com/parts-list/2013-ford-escape/chassis/front_susp_arms_stabilizer_x_member.html
