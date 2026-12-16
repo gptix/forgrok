@@ -1,0 +1,24 @@
+:PROPERTIES:
+:ID:       ba7744ad-8958-4c86-9f87-be7662b2d62f
+:END:
+#+AUTHOR: George P. Taylor IX
+#+CATEGORY: 03-projects
+#+CREATED: [2026-12-16 Wed 14:46]
+#+LAST_MODIFIED: [2026-12-16 Wed 14:46]
+#+TITLE: NewCo Services and Prices
+#+NODE-NAME: NewCoServicesAndPrices
+#+FILETAGS: :project:rosie-the-receptionist:newco:demo:price-list:voice-agent:
+#+DESCRIPTION: Fictional services and price list for NewCo, the demo business answered by Rosie the Receptionist, an AI phone agent on the xAI Voice Agent Builder.
+
+* About this list
+
+This is fictional demo data for the Rosie the Receptionist phone-agent demo. The AI should quote only these services and prices.
+
+* NewCo services and prices
+
+| Service        | Price per unit |
+|----------------+----------------|
+| Shoe Shine     | $50            |
+| Aura Cleansing | $2,500         |
+
+Each unit is one service.
