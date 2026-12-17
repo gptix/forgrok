@@ -18,7 +18,7 @@ This is fictional demo data for the Rosie the Receptionist phone-agent demo. The
 
 | Service        | Price per unit |
 |----------------+----------------|
-| Shoe Shine     | $50            |
-| Aura Cleansing | $2,500         |
+| Dog Polishing  | $25          |
+| Towel Refurbishment | $2         |
 
 Each unit is one service.
