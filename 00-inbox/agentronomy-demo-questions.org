@@ -1,0 +1,493 @@
+:PROPERTIES:
+:END:
+#+PROPOSED_PATH: 00-inbox/agentronomy-demo-questions.org
+#+COMMIT_MSG: Add Agentronomy NewCust voice-demo scoping questions
+#+AUTHOR: Joji Teira
+#+CATEGORY: Projects
+#+CREATED: [2026-12-15 Tue]
+#+TITLE: Agentronomy / NewCust voice demo — questions to answer
+#+NODE-NAME: AgentronomyNewCustDemoQuestions
+#+FILETAGS: :project:agentronomy:newcust:voice:demo:scoping:
+#+DESCRIPTION: Open questions for the Agentronomy bot-consultancy demo: a phone agent that captures a new customer's non-emergency service request, books it, records it, and notifies. Blocks the build until answered.
+
+* What this document is
+
+Not a plan. A list of decisions that are still open, ordered by what blocks
+the build. Each question is written so that a one-line answer closes it.
+
+Three questions gate everything else. Answer these first:
+1. What trade is NewCust actually in?
+
+   NewCust provides on site automobile services, like tire replacment, wheel repair, and light suspension work. It does not do work that requires a specialized workspace (e.g., body work).
+
+2. Is *emergency* in scope for version one, or is it a slide in the deck?
+
+   It is not in scope for version 1 of the demo.
+
+3. Is this artifact a *demo* or the *first pilot* of a product you intend to sell?
+
+   Both.  I would like to be able to show a potential customer that a team of agents can be interacted with via phone, with appropriate responses made and actions taken.
+
+
+* Questions only you can answer
+
+** Positioning
+- Is Agentronomy selling *the demo* (a proof), the *build* (a project), or
+  the *run* (a monthly service)? These have different price shapes and
+  different things the demo must prove.
+- What is the one sentence Agentronomy says it does, when a services company
+  owner asks? The demo has to be visibly an instance of that sentence.
+- Is NewCust a real named prospect, or a stand-in you are rehearsing on?
+  That changes whether the demo must survive contact with a real call.
+
+  Agentronomy will sell the build, and will be able to provide month;ly service and additional Bot functionality, again ad one-off delivery of Bots, and potentially ongoing maintenance/
+
+** The commercial frame
+- What are you charging NewCust for: setup fee, monthly retainer,
+  per-call, per-minute, or per-booked-job? A per-booked-job price is the
+  easiest to justify and the hardest to instrument.
+
+  The initial offer is setup of a 'real' version of the demo, tailored to the needs of NewCust.  For instance, NewCust should be able to have a phone-capable agent provide a schedule of services and prices, interact with scheduling and customer information systems, and provide at least initial messaging to NewCust and the caller who might become a customer of NewCUST.
+
+- Who owns the phone number after the engagement ends?
+
+  NewCust.
+
+- Who owns the transcripts, recordings, and the customer records the agent
+  creates? This must be written down before the first real call.
+
+  NewCust.
+
+- Is there a pilot term (e.g. 30 days, one service line, one ZIP) with a
+  written go/no-go, or does it drift into "it's live now"?
+
+  The initial offer should be a Grok Bot instance for free for two weeks (this is currently offered by SpaceXAI) with additional services (email, phone, customer DB) either paid directttly by NewCust, or passed through. Please research how similar consultancies are pricing initial services. One such is at https://botpractice.com/.  Asa this categggory of business is new, there will be others that can be researched.
+
+- Do you want exclusivity in their trade or geography? Say no now or price it.
+
+  No.
+
+** Risk appetite
+- If the agent mishandles a real emergency and the caller is harmed, who
+  carries that? Until you can answer in writing, emergencies stay out of scope.
+
+- Are you willing to let the agent quote a price to a real caller? Quoting is
+  the highest-value and highest-liability thing it can do.
+
+  I will discuss this with NewCust.  Perhaps the agent should be able to 'pencill in' a price, with a firm quote being a decision by NewCust.
+
+* Questions for NewCust (ask before scoping the build)
+
+** The business
+- What exactly do they sell? Trade, service list, and which services are
+  routine versus diagnostic.
+
+
+- Which single service should the demo use? It must be one where "is this
+  available?" has a clean yes, a known duration, and a known price.
+
+I will want you to identify alternatives, based on what a combination of Grok Bot and a telephony provider can offer.
+
+- Who is *David*? Owner, dispatcher, on-call technician, or account manager?
+
+  David Mullin is a one-person 'mobile mechanic' service provider servicing the Atlanta area.  His email address for business is classicSAABrepairs@gmail.com, though I do not know if he has any website.
+
+  What is he supposed to do when the text arrives?
+
+  I do not know for certain, but he likely will want to either text or phone the new customer.
+
+
+- Is the work performed at the customer's location (mobile service) or at a
+  fixed shop? This decides whether travel time is part of scheduling.
+
+  At the customer's location.
+
+
+- What is their definition of an *emergency*, in their words? Ask for three
+  real examples and one thing customers wrongly think is an emergency.
+
+I will ask David for clarification.  My understanding as of now is that it means 'I do not want to wait for service days or weeks in the future." There is no implication of present or imminent physical harm to a human.
+
+** Current state
+- What phone number do customers call today, and who answers it?
+
+  David's cell number.  Either David answers, or a voicemail is recorded.
+
+
+- What do they use for calendar and dispatch today — Google Calendar,
+  Outlook, Jobber, ServiceTitan, Housecall Pro, paper?
+
+  I do not know yet.
+
+
+- Where do customer records live today — an app, a spreadsheet, a filing
+  cabinet? Is it exportable?
+
+  I do not know yet.
+
+
+- What happens today when nobody answers? Voicemail? Missed call?
+
+  Voice mail or notice of a missed call.
+
+- What is their average ticket, and what is a booked job worth to them?
+  This sets what the demo is worth.
+
+  I do not know.  explained, in a phone conversation, what the system will be able to do.  David seemed very interested.
+
+
+** Authority
+- Who at NewCust can approve a change to the service menu or the prices the
+  agent quotes?
+
+  David.
+
+- Who is allowed to see the call transcripts?
+
+  David.
+
+* The scenario matrix
+
+Six cells. Only one is the named scenario. Decide which cells exist.
+
+|                 | Inquiry only     | Non-emergency job  | Emergency |
+|-----------------+------------------+--------------------+-----------|
+| New customer    | scope?           | THE NAMED SCENARIO | scope?    |
+| Existing customer | scope?         | scope?             | scope?    |
+
+All will exist.
+
+- Which cells must work for the demo to be credible?
+
+  Only one will be needed initially. If the initial demo piques intrest, we will then add capability to the demo platform.
+
+- Which cells are deliberately *shown as refused* ("I can't handle that,
+  let me get a person")? A visible, graceful refusal is more convincing to a
+  business owner than a fake success.
+
+  None of these.
+
+
+- For *inquiry only*: what is the output? A texted price list, an emailed
+  link, a callback promise, or nothing?
+
+  For customer:
+
+  'Thank you, <name>, for your interest!  You specifically asked about <services>.  We provided initial price estimates of <details>. David has been provided information about this call, and should contact you soon to confirm."
+
+  For David:
+  "At <time> We received a call from <name> about <services>. we provided him with an estimate of <$>, and provisionally scheduled an appointment for <time> at <location>. <customer> can be reaced by text at <number> and by email at <email>.
+  "
+- For *existing customer*: how does the agent know who is calling, and what happens when it guesses wrong?
+
+  Perhaps by the phone number called from. I think for other numbers, best to treat as a new customer with reconciliation handled by David and Grok Bot (not the phone agent).
+
+
+* Voice and telephony
+
+** Stack
+- Build on the Hermes voice gateway (Twilio → ElevenLabs STT → Hermes → TTS),
+  or buy a managed platform (Vapi, Retell, Bland)? Managed platforms ship
+  barge-in, voicemail detection, and transfers that the self-hosted path
+  does not yet have.
+- If self-hosted: who maintains it during the demo, and what happens if it
+  falls over mid-call?
+
+  A baseline would be what gohighlevel.com offers.  Additional needs and possible solutions can be researched with David.
+
+** The number
+- Whose number does the demo answer — a new number Agentronomy buys, a
+  forwarding number, or NewCust's real line?
+
+Either NewCust's existing number, or one procured by Newcust.
+
+- What area code? A local number materially changes how a caller behaves.
+
+  Good point.  Local exchanges for Atlanta are 404 (land and cell), 770 (land and cell) and 678 (Cell).  There may be others. To be confirmed.
+
+- Is the demo number the one that will be used in production? Changing
+  numbers later breaks every text thread.
+
+  The demo will call to a phone number of mine (Agentronomy) with services, pricing, hours, and other constraints changeable by me and Grok Bot or you managing a 'sample business profile' knowledge sliver on Tsuioku.
+
+
+
+** SMS readiness — likely the longest lead time
+- US application-to-person SMS requires A2P 10DLC brand and campaign
+  registration. It is a carrier process measured in days to weeks, not hours.
+
+
+- Do you have a Twilio account with an approved brand/campaign, or does that
+  clock start today? Until it is approved, SMS sends may be filtered or fail.
+
+  I do not yet.
+
+- Is there a fallback (email, or a voice read-back) if the text doesn't go?
+
+  Not yet.
+
+** Call behavior
+- What is the latency budget? Callers tolerate roughly a second; beyond that
+  they talk over the agent.
+
+  Need to investigate.
+
+- What happens on voicemail? The gateway has no voicemail detection today —
+  what does the agent do, and who notices?
+
+  I am unclear.  Do you mean 'what if the caller is an automated system?'  I'll need to think this through with you and Agentronomy's customerss.
+
+
+- Does the caller get to interrupt the agent mid-sentence?
+  Yes.
+
+- Is there a human the agent can transfer to? If not, the emergency cell is
+  impossible, not merely hard.
+I do not mean 'medical emergency'.  I mean 'willing to pay a premium for faster service'.
+
+- Are calls recorded? Georgia is one-party consent, but callers may be in
+  other states, and a two-party state changes the obligations.
+
+  The calls should be to a Georgia phone number.  The agent should specify that calls are recorded.
+
+
+- How long are recordings and transcripts retained, and who can delete them?
+
+  Unclear how long.  Newcust will have control.
+
+- Does the agent say it is an AI? Some jurisdictions require disclosure, and
+  NewCust's customers will ask.
+
+  Yes. A standard greeting like that used by Grok Bot on outbound calls should suffice.
+
+* Reference materials
+
+- Where does the service menu live — YAML, Org, a spreadsheet, a database?
+
+  If NewCust uses Grok Bot, wither on Grok Bot's computer memory, or in a simple text or PDF file.
+
+
+
+  Who edits it, and does that person work for Agentronomy or NewCust?
+
+NewCust.
+
+
+- Does the agent quote exact prices, "starting at", or refuse and route?
+
+to be clarified with NewCust.
+
+- What does the agent say when asked something that isn't in the menu?
+  Silence, a guess, or a graceful "I'll have someone call you"?
+
+    To be clarified. Probably the graceful suggestion.
+
+- Hours of operation: normal hours, holidays, and what happens on a call
+  after hours?
+
+  The phone should alwsys be answered.  Normal business hours will be stored with other business info, such as the price list.
+
+- Geography: a ZIP allowlist, a radius, or named towns? What does the agent
+  do with a caller just outside the boundary — refuse, or book and flag?
+
+  Good question.  I'll need to clarify business rules with NewCust.
+
+- Does the menu change seasonally or with promotions? If yes, who pushes the
+  change and how fast must it take effect?
+
+Changes will be the responsibility of NewCust, unless a services agreement redefines this.
+
+* Calendar
+
+- Which calendar does the agent read and write?
+
+  Tbe investigated.
+
+
+- Whose calendar is it — David's, a dispatch calendar, one per technician?
+
+  To be clarified.  david is a sole proprietor.  Other NewwCusts might have a more complex calendar set up.
+
+- Is availability real free/busy, or a slot template the agent offers?
+
+  to be clarified.
+
+- What is the duration of the demo service, and is there travel time before
+  or after it?
+
+  To be clarified.
+
+
+- How does double-booking get prevented when two callers want the same slot?
+
+  To be clarified.
+
+- What if there is no slot in the window the caller wants? Nearest
+  alternative, waitlist, or callback?
+
+  to be clarified with NewCust.  For David, probably ask caller.
+
+
+- Timezone and DST handling — the caller, the shop, and the technician may
+  differ.
+
+  David eill deal with East Coast time only.
+
+* Customer database
+
+- Where do records live now, and what is the system of record?
+
+  Do not know yet.
+
+- What is the match key for an existing customer — phone number? Email?
+  Name plus address?
+
+   not know yet.
+
+- Caller ID is unreliable: blocked, spoofed, or a shared family phone. What
+  does the agent do when it can't identify the caller?
+
+  Probbably specify the possible incorrectness in texts and emails to Newcust / David.
+
+
+- Which fields are mandatory to create a record? Name, phone, address,
+  service, slot — anything else?
+
+   be clarified.
+
+- Does the agent write the record before or after the caller confirms? What
+  happens to a half-finished record when the call drops?
+
+  To be clarified.
+
+
+- Is there deduplication, or will the demo leave two "David Smith" records?
+
+  Probably handled by NewCust with guidance by Grok Bot or other agent team.
+
+- How is PII stored, for how long, and who can read it?
+
+  Unclear.
+
+- Does the agent read the address and phone back to confirm spelling?
+
+  Yes.
+
+* Messaging
+
+- SMS confirmation: what exactly does the customer receive? Date, time,
+  address, service, price, cancellation path, and a reply number?
+
+  Date and time call received
+  Date, time, location of PROPOSED service call by David.
+  Initial proposed cost.
+  '<person or role> will be immediately notified of this call.
+
+
+- Who is the SMS *from*? Does the customer recognise the sender?
+Unclear yet.
+
+- "Texts David": what is the content, and what is David expected to *do*
+  with it? Is there a reply pathway back to the agent or the customer?
+Time of call
+Proposed date, time, location of service call
+Proposed services to be provided.
+*EMERGENCY / URGENT* status
+pohne number of caller
+respond by voice? teXT? EMAIL?
+
+
+- Outbound email: which account, which from-address, and is the sending
+  domain authenticated (SPF/DKIM)? Unauthenticated mail lands in spam and
+  the demo looks broken.
+
+  I'll want the demo to be authenticatable, and to be able to give advice to Newcust.
+
+- Does the customer get both SMS and email, or only one?
+  Cutomert should get only one, as preferred by customer.
+
+* Failure modes
+
+Walk each of these and decide the behaviour. Each is a question, not a task.
+
+To be clarified by NewCust.
+
+- The caller is actually having an emergency and says so calmly.
+- The caller is angry before the agent says anything.
+- The caller is outside the service area.
+- The caller asks for something the menu doesn't contain.
+- The agent mishears the address or the phone number.
+- The call drops halfway through booking.
+- The calendar is unreachable when the agent tries to book.
+- The SMS fails after the booking succeeded.
+- Two calls arrive at once for the same slot.
+- The caller asks "am I talking to a person?"
+
+* Demo logistics
+
+- Live call in the room, or a recorded screen-and-audio capture?
+Live in room
+
+- Who dials in — you, a colleague, NewCust staff?
+  Me
+
+- How long is the demo? What is the single moment that has to land?
+  one or two minutes
+
+- Do you show the back office — the record appearing, the text arriving on a
+  phone held up to the audience? That is usually the convincing part.
+  Yes
+
+- What is the fallback if the call fails on the day? A recording is a
+  legitimate fallback; an apology is not.
+
+  Please clarify.
+
+- Is the demo call against a sandbox number, or will it leave real records
+  and real texts in someone's calendar?
+
+  The demo should make a change to my Google calendar, send a response text, snd send a response email (with business data, status of changes made, transcript, and either audio recording or link to recording), fact that SMS or email was sent to caller.
+
+* Build versus buy, and the known gap
+
+- The Hermes voice gateway writes an enquiry to a local SQLite file. Nothing
+  is notified, no slot is reserved, nothing is dispatched. The "and then
+  what" half must be built or bought — that is the actual integration work,
+  not the phone call.
+
+  If the customer starts susing Grok Bot, Grok Bot updates customer's schedule as agreed.  Need to know what their system is.
+
+- Do you build that dispatch layer yourself for the demo, or use a platform
+  that already has calendar and CRM connectors?
+
+  For the demo, I'll be starting with Grok Bot, with integration to Google Calendar, and storage of business data in org-roam files.
+
+- What is the smallest set of connectors that makes the demo honest? Calendar
+  write, record create, one outbound SMS. Email is optional for the demo.
+
+  For first version of demo, eemail is not needed from phone agent.
+
+How long do you have before the demo? That number decides build vs buy.
+
+Price 'buy'.  Estimate time (or ID major tasks) for 'build.
+
+
+* Sequenced: the order I would answer these in
+
+1. What trade is NewCust in, and which single service does the demo sell? For David, mobile automobile repair.  Demo 'sells' such services.
+2. Which calendar and which customer database — the two integrations. For demo, my Google Calendra.
+3. Is emergency in or out. (Recommendation: out for v1, shown as a graceful
+   refusal.) As mentioned, Medical or imminent serious damage is out of scope. 'Please call 911.'
+4. Whose phone number, and is SMS already approved? My google number receives.  SMS approval unclear.
+5. What does David do when the text arrives? David will review proposed event on calendr.  Rest of handling will be for Grok Bot or a Hermes agent.
+6. What is Agentronomy charging, and for what? Price unclear: Agentronomy provides initial consultation, list of decisions and open questions, and can oversee implkementation of Grok Bot and Phone Agent.
+7. Everything in the failure-modes list.
+
+* Open risks
+
+- 10DLC registration lead time may not fit the demo date.
+- No human transfer path means emergencies cannot be handled, only refused.
+- Quoting a price to a real caller is the highest-liability behaviour;
+  consider having the agent confirm a range rather than a firm number.
+- A demo that leaves real records in someone's real calendar creates cleanup
+  work and, if it texts a real customer, a real problem.

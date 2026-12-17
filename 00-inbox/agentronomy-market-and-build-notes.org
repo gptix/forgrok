@@ -1,0 +1,242 @@
+:PROPERTIES:
+:END:
+#+PROPOSED_PATH: 00-inbox/agentronomy-market-and-build-notes.org
+#+COMMIT_MSG: Add Agentronomy market pricing, demo service shortlist, build estimates
+#+AUTHOR: Joji Teira
+#+CATEGORY: Projects
+#+CREATED: [2026-12-15 Tue]
+#+TITLE: Agentronomy — market pricing, demo service, build estimate
+#+NODE-NAME: AgentronomyMarketAndBuildNotes
+#+FILETAGS: :project:agentronomy:newcust:pricing:build:research:
+#+DESCRIPTION: Companion to AgentronomyNewCustDemoQuestions. Published pricing from botpractice.com and 2026 market guides, a shortlist for the demo service, the build task estimate, the buy-stack costs, and the draft email to David Mullin.
+
+* Scope of this note
+
+Reference material, not decisions. The decision record is
+=agentronomy-demo-questions.org=. This file holds the research behind
+those decisions and is safe to revise as the market moves.
+
+What NewCust is: *David Mullin*, sole proprietor, mobile automobile service
+in the Atlanta area. Tire replacement, wheel repair, light suspension. No
+bodywork, no work needing a fixed workspace. Business email
+=classicSAABrepairs@gmail.com=. One person, answers his own cell.
+
+* Comparable practice: botpractice.com
+
+Closest published comparable — US service businesses, Grok Bot, an
+"you approve" operating model. Figures as published on the site,
+read 2026-12-15.
+
+| Item                                        | Price                      |
+|---------------------------------------------+----------------------------|
+| Free 15-minute fit call                     | $0                         |
+| AI assessment (session + 3-7 ranked findings) | *$999*                   |
+| Two-week Kickstart, fixed scope             | *$6,000-$7,500*            |
+| Founding clients, 3 spots, half price       | *$3,000-$3,750*            |
+| Run-and-improve retainer                    | *$2,500/mo, 10 hrs, cancel any month* |
+
+** Ground rules worth copying verbatim
+
+- Read-only first. Bots start by reading; write access arrives one
+  permission at a time.
+- *Drafts before sends.* Anything that changes data or contacts a customer
+  arrives as a draft and waits for a human yes. This is the clean answer to
+  the price-quoting liability question.
+- *Your accounts.* Workspaces, licences and documentation belong to the
+  client from day one.
+- One agent, one job. A one-page job description per agent.
+- No silent failures. Every workflow reports when it is unsure.
+- Shadow before live. A new workflow runs beside the person doing the job
+  today until its results match theirs.
+- The engineer who builds it answers when it breaks.
+
+* Market ranges, 2026
+
+** General AI automation
+
+| Segment                        | Setup        | Monthly        |
+|--------------------------------+--------------+----------------|
+| Small business, 1-2 workflows  | $1,500-$5,000 | $500-$1,500   |
+| Mid-market                     | $5,000-$20,000 | $1,500-$4,000 |
+| Enterprise                     | $20,000-$100,000+ | $3,000-$8,000+ |
+| Scoped pilot (consensus)       | $5,000-$15,000 | —            |
+| Consulting, hourly             | $100-$450/hr | —              |
+
+** Voice agents specifically
+
+| Provider              | Setup          | Monthly        | Per minute     |
+|-----------------------+----------------+----------------+----------------|
+| 99 Agents             | $2,250         | $99            | $0.33          |
+| Vocetto               | $500-$2,500    | $299-$999      | $0.30-$0.35    |
+| AI 101                | $1,999         | $100           | $0.30          |
+| Leadlock (guidance)   | $500-$1,500    | $497-$997      | 50-70% gross target |
+
+Published implementation tiers by complexity: $0-$500 template; $500-$1,500
+calendar + SMS; $1,500-$3,000 CRM + multi-channel; $3,000-$5,000
+multi-location or compliance.
+
+* Pricing recommendation
+
+Do *not* lead with a free setup. Every comparable charges one, and a setup
+fee qualifies serious buyers. Two shapes that fit a new practice better:
+
+1. *Founding-client trade* — half-price setup in exchange for a published
+   before-and-after case study (approved by the client before it goes out)
+   plus one reference call. Converts the discount into an asset.
+2. *Free two weeks of the running instance, setup paid up front.* Discount
+   the risk, not the work.
+
+Caution: a free bot is not free phone calls. Telephony and SMS are separate
+bills, typically $0.07-$0.31/min plus carrier fees. Confirm who pays those
+before any "free" period is promised.
+
+* Buy stack and run cost
+
+| Piece                                  | Option            | Cost                  |
+|----------------------------------------+-------------------+-----------------------|
+| Phone + SMS + calendar + CRM + email   | GoHighLevel Unlimited | *$297/mo*, 14-day trial |
+| Same, smaller                          | GoHighLevel Starter | $97/mo, 3 sub-accounts |
+| AI Employee add-on                     | GoHighLevel       | +$20 / $50 / $97 per sub-account/mo |
+| Dedicated voice layer                  | Retell / Vapi / Bland / ElevenLabs | $0.07-$0.31/min |
+| Grok Voice (via aggregator)            | Leadlock plans    | ~$0.12-$0.18/min      |
+| Telephony carriage                     | Twilio            | number ~$1.15/mo; inbound ~$0.0085/min; SMS ~$0.008/msg |
+
+Why HighLevel matters here: it collapses the number, SMS, A2P 10DLC
+registration, calendar, CRM and email into one account, and its 14-day trial
+matches the demo window. That removes the only item with a multi-week lead
+time.
+
+* Demo service shortlist
+
+Criterion: a service with a clean yes, a flat price, and a fixed duration,
+where the only variable is the vehicle. It has to be decidable inside 90
+seconds.
+
+| Rank | Service                        | Why                              | Watch out |
+|------+--------------------------------+----------------------------------+-----------|
+| 1    | Battery replacement            | Flat price, 20-30 min, no diagnosis | Confirm David offers it |
+| 2    | Oil and filter change          | Flat price, ~45 min, exercises a lookup | Confirm he offers it |
+| 3    | Single tire replacement (customer-supplied tire) | On his stated menu    | Needs tire size; adds a question |
+| 4    | Wheel repair (curb rash)       | Priced by wheel diameter         | Variable duration, often sublet |
+
+Avoid "light suspension work" for the demo: "which part?" is a diagnosis,
+and diagnosis does not fit a 90-second call.
+
+Fallback if David only does tires: use *single tire replacement*.
+
+* Build estimate — Grok Bot + Google Calendar + org-roam
+
+| #  | Task                                                       | Est.      |
+|----+------------------------------------------------------------+-----------|
+| 0  | Lock demo script: service, price, hours, geography, 911 line | 0.5 d   |
+| 1  | Business profile as org-roam node in the format the bot reads | 0.5 d  |
+| 2  | Voice layer: number, voice account, agent prompt, tool wiring | 2-4 d  |
+| 3  | Latency tuning and barge-in check on real calls            | 1 d       |
+| 4  | Google Calendar: OAuth, free/busy read, event create, timezone | 1-2 d |
+| 5  | Customer record: where it lands, dedupe                    | 1 d       |
+| 6  | SMS: number, 10DLC, confirmation template, David alert     | 1 d + carrier wait |
+| 7  | Email: authenticated domain (SPF/DKIM), booking notice     | 0.5 d     |
+| 8  | Back-office view: record, transcript, what was sent        | 0.5-1 d   |
+| 9  | Rehearsal and record the fallback video                    | 1-2 d     |
+
+Total *9-13 working days* of build. Critical path is SMS registration, not
+code, unless HighLevel carries the SMS leg.
+
+* Design notes that outrank the build list
+
+** Urgent is a revenue tier, not an emergency
+
+David's meaning of "emergency" is "I don't want to wait days or weeks" —
+willingness to pay for speed, not danger. Treat it as a priority surcharge.
+
+- A verbatim tripwire line for actual danger: anything about injury, fire, a
+  car in a live lane — *"Please hang up and call 911."* Then stop selling.
+  Rehearse it out loud before the demo.
+- "Urgent" must be a tag on the record and an immediate text to David, never
+  a slot the agent promises. A one-person business cannot be committed by a
+  bot.
+
+** A sole proprietor almost never has a same-day slot
+
+Three or four jobs a day. "Nothing free until Thursday" is the normal
+conversation, not the edge case. The demo script must rehearse it, or it
+will fall apart on the first real Tuesday call.
+
+** Inbound spam is the voicemail question in disguise
+
+Outbound voicemail detection does not apply — the agent only receives. The
+real risk is a robocall or an automated system talking to the agent forever.
+Rule: if the caller does not answer a direct question twice, end the call.
+
+** Nothing reaches a customer without a human gate
+
+Steal botpractice's rule. The agent drafts the estimate; David approves it.
+This is the cheapest possible solution to the quoting-liability problem.
+
+* Draft email to David
+
+Not sent. Jud sends it. Adjust the sign-off and sending address.
+
+#+begin_quote
+Subject: Quick questions for the phone-agent demo
+
+Hi David,
+
+Thanks for taking my call — good to hear the mobile work is keeping you
+busy.
+
+I am building the phone-agent demonstration now, and I want it to match how
+you actually work rather than a generic version. Most of what I need is
+quick. If you can answer even a few of these in a reply, that is plenty —
+no need to do it all at once.
+
+1. Services and prices — can you send your current list with prices? Even a
+   rough one is fine to start.
+
+2. What does an average job pay you, and how many jobs do you do in a
+   typical day?
+
+3. Do you do batteries and oil and filter changes, or mostly tires and
+   suspension?
+
+4. Hours — which days and hours do you want the phone answered, and what
+   should it say when you are off?
+
+5. Travel — how far do you go from your base, and is there anywhere you
+   would rather not cover? A list of towns or ZIPs is ideal.
+
+6. What do you use today to keep track of appointments — paper, Google
+   Calendar, your phone, an app? And where do you keep customer details?
+
+7. When someone calls and you cannot pick up, what happens now? Voicemail,
+   or do you call back when you see the missed call?
+
+8. "Urgent" — when a caller says they cannot wait days, do you want to know
+   straight away, and would you charge a priority fee to squeeze them in?
+   Roughly how much?
+
+9. When an appointment is booked, how do you want to be told — text, email,
+   or both? Is this email address the right one for that?
+
+10. Is there anything customers ask on the phone that is a waste of your
+    time, that you would want handled differently?
+
+To be clear about the stage we are at: nothing goes live until you have
+heard it and approved it. For now this is a demonstration on my own phone
+number and my own calendar. No calls to your customers, and no changes to
+your business.
+
+Thanks David,
+
+Jud
+#+end_quote
+
+* Open items
+
+- Confirm whether a free Grok Bot period exists, and whether it covers
+  telephony. Unverified as of 2026-12-15.
+- Decide the voice layer: HighLevel versus a dedicated voice platform.
+- Start A2P 10DLC unless HighLevel carries it.
+- Ask David what his calendar and records are before assuming Google
+  Calendar is the right target.
+- Entity and tax question: invoicing a Georgia sole proprietor.
