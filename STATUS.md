@@ -1,7 +1,7 @@
 
 # STATUS.md — Living Operational Snapshot
 
-**Last updated:** 2026-11-29
+**Last updated:** 2026-12-18
 **Maintainer:** George Taylor + Grok
 **Companion files:** BOOT.md, STRUCTURE.md, README.md, 01-core/memory/joji-grok-project-memory.org, 01-core/memory/voight-kampff-protocol.org, 08-skills/UpdateProjectStatus.org, 02-infrastructure/procedures/TsuiokuTwoMachineSync.org
 
@@ -30,8 +30,8 @@
 - 2026-11-17: Team-wide path rule: every `#+PROPOSED_PATH:` in a node proposal starts with `~/local-side/` (this repo) or `~/local-side-private/` (the private repo). `GenerateTsuiokuNodeText` and the finalize helper still describe repo-relative paths; see open item 17.
 - 2026-11-18: Goals restated: Gregorio is George's primary agent, Withnail stays air-gapped (Zero Human Organization practice), the T470s is the daily driver, and the X230s and the spare Pi 5 may take internet research and long-cycle jobs. Proposals only; machine names not yet chosen.
 - 2026-11-19: The methods-research bot was renamed from Mytis to Myrtis; historical records keep the old name. The GrokBot.Rocks new-bot check moved into her Monday and Thursday watch. Bot catalogs are read-only sources: nothing is adopted without a team discussion, and app catalogs such as GrokApps.Rocks are treated with caution.
-- 2026-11-20: `00-inbox/` holds three unfiled drops (Pi 5 Hermes brief, Karpathy discussion, DoAnything business research); summary nodes are proposed and await George's finalize. Plan-node roster still lacks Myrtis, Emily, Fafnir, Alice, Velma and the BSV bot.
-- 2026-11-20: Team preference: do not connect the Google Ads or Google Analytics connectors for now, and do not use Obsidian with Grok Bot (or Grok). A video-series task list was drafted (Grok Bot teams, Emacs/org-roam, local models, Omarchy); the node is still unfiled (see open item 18).
+- 2026-11-20 (closed by 2026-12-11): the three 00-inbox drops are filed (Pi 5 Hermes brief, DoAnything business research, and the rest). On 2026-12-18 `00-inbox/` held three new drops committed 2026-12-14 and 2026-12-16; they were sorted in the 2026-12-18 filing batch, and `00-inbox/` is empty again. The plan-node roster was updated in that batch (see open item 19).
+- 2026-11-20: Team preference: do not connect the Google Ads or Google Analytics connectors for now, and do not use Obsidian with Grok Bot (or Grok). A video-series task list was drafted (Grok Bot teams, Emacs/org-roam, local models, Omarchy); the node is filed at `03-projects/TsuiokuPresentation/VideoSeriesTasks.org` (open item 18 is closed).
 - 2026-11-20: Team rule TR-2026-11-20-2: never delete a bot conversation, including ones that show up in X, because that can delete the bot. Per-bot blueprints are kept in the private companion repo (name only).
 - 2026-11-22: Per-bot team blueprints for the then-current roster were filed in the private companion repo.
 - 2026-11-23: An eviction-research memo was filed in the private companion repo (original kept unedited, plus an index node).
@@ -40,6 +40,11 @@
 - 2026-11-27: Friday librarian audit, then a public filing batch. `AutomateAnythingWithGrokBot` (a public summary of lauren's @poteto X Article) was added, and its team-commentary section was later rewritten so it names no team internals. Public rule nodes were filed: `NoAdsAnalyticsOrObsidianConnector`, `NeverDeleteBotConversations` (TR-2026-11-20-2), and `PublicBotTemplatesNeedFelixAndGeorge`.
 - 2026-11-27: The three `00-inbox/` drops were filed as summary nodes (`KarpathyLlmWikiDiscussionOctNov2026`, `DoAnythingPi5HermesResearchBrief2026`, `DoAnythingLowUpfrontBusinessResearch2026`), with each unedited original moved out of `00-inbox/`. The video-series task list was filed at `03-projects/TsuiokuPresentation/VideoSeriesTasks.org`. The librarian test-question set was frozen at `00-meta/TsuiokuLibrarianTestQuestions.org`. Side branches `lisbet/status-2026-10-27` and `local-side` are unchanged (open item 14).
 - 2026-11-29: T470s static hostname changed from `omarchy` to `st-pancras-station` (pretty name "St Pancras Station") on 2026-11-28/29. The Tailscale device name is still `omarchy`.
+- 2026-12-02: BOOT.md section 3 refreshed to 2026-12-02 and GrokBotRocksLocalCatalog added to the live skills list (`91ec0c1`); STATUS.md separator spacing fixed (`da9181f`).
+- 2026-12-14: Ford Escape 2013 front-suspension parts proposal committed to `00-inbox/` (`84957c6`).
+- 2026-12-16: Rosie the Receptionist demo nodes added under `03-projects/rosie-the-receptionist/` (`1a2a35b`, `05c577d`); the NewCo price list was updated (`a4a9f10`). Two more notes were committed to `00-inbox/` (`1ef2e5e`).
+- 2026-12-18: The telephony advice node was removed from `03-projects/tate-city-bakes/` and its mention dropped from BOOT.md (`26c25cf`, pushed 2026-12-18).
+- 2026-12-18: Filing batch from the Friday librarian audit: two notes removed from `00-inbox/`; the Ford Escape 2013 front-suspension parts node filed at `03-projects/ford-escape-2013/FordEscape2013FrontSuspensionParts.org`; `RosieTheReceptionistAgentBrief.org` services and prices synced with the updated price list; `TsuiokuLibrarianBotPlan` roster updated.
 
 ---
 
@@ -106,7 +111,7 @@ Grok Bot team workflow skills (kept in the bots' own skill store, not in `08-ski
 
 - Gregorio is the Grok Bot "CEO" and coordinates the team. Roster and general roles: `03-projects/tsuioku-librarian/TsuiokuLibrarianBotPlan.org`
 - Lisbet the Librarian runs a Friday full audit and, in current practice, a shorter change-check on other days (~7:30–7:45 AM ET), and files Tsuioku material after approval. Formal confirmation of that cadence is still open.
-- Team rules (2026-11-13 / 2026-11-16 / 2026-11-17): dated rules, direct-to-specialist routing, question numbering by source, the baseline draft-only / push-on-George's-say rule, and the `~/local-side/` path prefix. Canonical rule nodes are proposed and await George's finalize.
+- Team rules (2026-11-13 / 2026-11-16 / 2026-11-17): dated rules, direct-to-specialist routing, question numbering by source, the baseline draft-only / push-on-George's-say rule, and the `~/local-side/` path prefix. Canonical rule nodes are filed under `01-core/principles/` (DatedRulesNewestWins, DirectToSpecialistRouting, QuestionNumberingBySource, TeamBaselineRule, ProposedPathLocalSidePrefix, and others); DeadlineCheckQuietMessage is still unfiled (George said wait), and TR-2026-11-27-1 has no node yet (draft: StopAfterSameErrorTwiceAndHandoffLimit, 2026-12-11).
 - Rules for every agent: `01-core/principles/ApprovalBeforeCommit.org`, `01-core/principles/GitAuthorPerBot.org`
 - Private companion repo: `tsuioku-private` (separate; nothing from it is quoted or summarized here)
 
@@ -137,7 +142,7 @@ Grok Bot team workflow skills (kept in the bots' own skill store, not in `08-ski
 16. (closed 2026-11-27) The three `00-inbox/` drops were filed as summary nodes, with each unedited original moved out of `00-inbox/`.
 17. (closed 2026-11-27) `GenerateTsuiokuNodeText` and `forgrok-org-helpers.el` now follow the `~/local-side/` / `~/local-side-private/` path rule. The helper picks the repo from the prefix and stages a repo-relative path.
 18. (closed 2026-11-27) Video-series task list filed at `03-projects/TsuiokuPresentation/VideoSeriesTasks.org`. Hard rule in that node: the private companion repo never appears on screen; demos use a throwaway knowledge base.
-19. (open 2026-11-20) Update `TsuiokuLibrarianBotPlan` roster (still dated 2026-10-31): add Myrtis, Emily, Fafnir, Alice, Velma, Basil, and Connor; record the Friday-full plus weekday-short audit cadence if George confirms it (D82).
+19. (roster updated 2026-12-18; cadence still open) `TsuiokuLibrarianBotPlan` roster now lists Myrtis, Emily, Fafnir, Alice, Velma, Basil, Connor, Coach Sales Desk and Front Desk Francine. Still open: record the Friday-full plus weekday-short audit cadence if George confirms it (D82).
 20. (closed 2026-11-27) Librarian test-question set frozen at `00-meta/TsuiokuLibrarianTestQuestions.org` (22 questions, including TQ-22).
 
 ## 4. Recent Session Notes
