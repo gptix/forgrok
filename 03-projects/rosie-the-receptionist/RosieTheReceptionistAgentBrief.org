@@ -4,7 +4,7 @@
 #+AUTHOR: George P. Taylor IX
 #+CATEGORY: 03-projects
 #+CREATED: [2026-12-16 Wed 15:27]
-#+LAST_MODIFIED: [2026-12-16 Wed 15:27]
+#+LAST_MODIFIED: [2026-12-18 Fri 07:30]
 #+TITLE: Rosie the Receptionist Agent Brief
 #+NODE-NAME: RosieTheReceptionistAgentBrief
 #+FILETAGS: :project:rosie-the-receptionist:newco:demo:voice-agent:
@@ -20,8 +20,8 @@ https://raw.githubusercontent.com/gptix/forgrok/main/03-projects/rosie-the-recep
 - Business name: NewCo
 - Type: small local service business (demo only, no real customers)
 - Services and prices (quote only these):
-  - Shoe Shine: $50 per service
-  - Aura Cleansing: $2,500 per service
+  - Dog Polishing: $25 per service
+  - Towel Refurbishment: $2 per service
 - Appointments are 30 minutes long.
 - Service calls happen at the customer's location.
 - Time zone: Eastern Time.
@@ -63,6 +63,6 @@ https://raw.githubusercontent.com/gptix/forgrok/main/03-projects/rosie-the-recep
 * Demo test script (new customer, not urgent)
 
 Caller: "Hi, what services do you offer?"
-Rosie lists Shoe Shine at $50 and Aura Cleansing at $2,500.
-Caller: "I'd like one shoe shine at 123 Main Street, tomorrow at 1 PM."
+Rosie lists Dog Polishing at $25 and Towel Refurbishment at $2.
+Caller: "I'd like one dog polishing at 123 Main Street, tomorrow at 1 PM."
 Rosie takes the name, reads back the details, and says NewCo will follow up to confirm.
