@@ -1,6 +1,6 @@
-#+PROPOSED_PATH: ~/local-side/03-projects/ford-escape-2013/FordEscape2013FrontSuspensionParts.org
-#+COMMIT_MSG: Add Ford Escape 2013 front suspension parts sourcing table
-############ THIS LINE AND ALL ABOVE WILL BE DELETED, WITH NEW :PROPERTIES: DRAWER STARTING AT VERY BEGINNING OF FILE ###################
+:PROPERTIES:
+:ID:       19e5a870-75b6-42a8-9543-7d697ed24d45
+:END:
 #+AUTHOR: George P. Taylor IX
 #+CATEGORY: 03-projects
 #+CREATED: [2026-12-04 Fri 17:52]
