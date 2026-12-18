@@ -4,7 +4,7 @@
 #+AUTHOR: George P. Taylor IX
 #+CATEGORY: 03-projects
 #+CREATED: [2026-10-26 Mon 18:10]
-#+LAST_MODIFIED: [2026-10-31 Sat 14:30]
+#+LAST_MODIFIED: [2026-12-18 Fri 13:00]
 #+TITLE: Tsuioku Librarian Bot Plan
 #+NODE-NAME: TsuiokuLibrarianBotPlan
 #+FILETAGS: :project:tsuioku:librarian:agents:grokbot:memory:
@@ -40,16 +40,24 @@ A dedicated bot that keeps George's standing instructions ("always", "never", "f
 
 * Team covered by the audit
 The standing-instruction audit covers every agent on George's team:
-- Gregorio: Grok Bot "CEO"; coordinates the other agents.
+- Gregorio: Grok Bot "CEO" and primary bot; coordinates the other agents (George, 2026-11-14 and 2026-11-27, TR-2026-11-27-3).
 - Lisbet the Librarian: runs this audit and files Tsuioku material after approval.
 - Dora the Document Docketer: files documents and evidence.
 - Della the Deadline Keeper: tracks deadlines.
 - Quinn the Question Queue: keeps the queue of open questions.
 - Penny the Payments Tracker: tracks payments.
 - Milo the Mail Marshal: handles forwarded email.
-- Felix the Fraud Fighter (formerly FraudFighter): fraud watch.
+- Emily the Email Empress: morning newsletter and email review.
+- Felix the Fraud Fighter (formerly FraudFighter): fraud watch; reviews public templates and, in Trial T2, Lisbet's filings.
 - Eva the Eviction Manager: helps with a lawful residential eviction.
 - Roberto the Record Ranger: researches and organizes lawfully obtained public records.
+- Myrtis the Methods Researcher (formerly Mytis, renamed 2026-11-19): X and GrokBot.Rocks watch, methods research.
+- Velma the VA Handler and Alice for Auto Insurance: single-matter specialists.
+- Fafnir the Ford Manager: vehicle matters.
+- Basil the BSV Expert: hired 2026-11-17.
+- Connor, the Consultant Desk: hired 2026-11-24 (named 2026-11-24).
+- Coach Sales Desk: sales partner for local-business consulting (opportunity maps, reports, quotes, follow-up drafts).
+- Front Desk Francine: front desk for one-person and small-crew businesses (voicemails and texts into a ranked to-do list with replies, bookings, quotes and invoices drafted for approval).
 - Withnail: local agent on hermes-pi, outside Grok Bot.
 
 * Intake from Dora
