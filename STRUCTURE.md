@@ -70,6 +70,7 @@ Active or significant:
 Also present on `main` (keep or park explicitly):
 
 - `ai-services`, `arrest-demographics`, `local-ai-agents`, `sources`, `test-grok-build`
+- `ford-escape-2013`, `rosie-the-receptionist`, `tate-city-bakes` (added to this list 2026-12-25)
 
 Removed from `main` (do not list as live): `rental`, `05-wiki/`.
 
