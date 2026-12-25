@@ -1,0 +1,126 @@
+:PROPERTIES:
+:ID:       52b96f4d-e0fe-4a28-995e-4bf2a2793fc7
+:END:
+#+AUTHOR: George P. Taylor IX
+#+CATEGORY: 02-infrastructure
+#+CREATED: [2026-12-25 Fri 00:10]
+#+LAST_MODIFIED: [2026-12-25 Fri 00:10]
+#+TITLE: Samsung UN50TU700D 50-inch TV — Specs, Privacy Wipe, and Omarchy Monitor Plan
+#+NODE-NAME: SamsungUN50TU700DTv
+#+FILETAGS: :hardware:samsung:tv:monitor:omarchy:inventory:
+#+DESCRIPTION: Hub for the Samsung 50-inch Crystal UHD TV (model UN50TU700DF, type UN50TU700D): label identifiers, verified specs, a checklist to wipe personal data, and the plan to use it only as a monitor for an Omarchy computer.
+
+* Role
+Household Samsung smart TV, to be wiped of all personal information and then used only as a monitor for an Omarchy (Arch + Hyprland) computer built on a spare ThinkPad X230 or a Raspberry Pi 5.
+
+* Goals
+1. Completely wipe all personal information from the TV (accounts, app logins, Wi-Fi credentials, browsing data, viewing-data consents).
+2. Use the TV only as a monitor for an Omarchy computer on a spare X230 or a Raspberry Pi 5.
+
+* Identity (rear label, photo of 2026-12-24)
+| Field | Value |
+|-------+-------|
+| Brand | Samsung |
+| Model / MODELE NO. | UN50TU700DF |
+| Type No. | UN50TU700D |
+| Model Code | UN50TU700DFXZA (left part hidden by glare; "TU700DFXZA" legible; consistent with Model UN50TU700DF) |
+| Version No. | AB0? ... UTU700D / UTU7000K-U50TK1 (partly hidden by glare) |
+| Serial | serial in tsuioku-private (verify from photo) |
+| Typical power | 65 W |
+| Power rating | AC110-120V~ 50/60Hz 125W |
+| Origin | Made in Mexico |
+| Wi-Fi module | Contains Tx FCC ID: A3LWCT730M |
+| Manufactured | October 2020 (month partly legible) |
+| Distributor on label | Samsung Electronics America Inc., Ridgefield Park NJ |
+
+Decoding: =UN50= = 50-inch US set; =TU700D= = retailer variant (Costco / Sam's Club) of the 2020 TU7000 Crystal UHD 4K series; =FXZA= = North America. RTINGS treats the TU700D as a TU7000 variant.
+
+Note: stray text appended to [[file:ThinkpadT470s.org][ThinkpadT470s]] and [[file:ThinkpadT470sBatteriesAndSpeakers.org][ThinkpadT470sBatteriesAndSpeakers]] (an unfiled 2026-08-28 draft, =SamsungUn50Tu7000Wipe=) reads this same set as UN50TU7000FXZA, version "A803 — UTU7000 / UTU7000K-U507K1", 115 W. The 2026-12-24 photo shows UN50TU700DF / UN50TU700D, UTU7000K-U50TK1, and 125 W. Treat the photo readings as current; the serial in that draft matches the earlier reading of this label.
+
+* Specs
+| Feature | Value | Source |
+|---------+-------+--------|
+| Screen | 50" class (49.5" diagonal), 16:9 | Samsung UN50TU700D manual, specs page |
+| Panel | VA, edge LED, 10-bit (8-bit + FRC) | DisplayDB (UN50TU7000) |
+| Resolution | 3840 x 2160 (4K UHD) | Samsung manual |
+| Refresh rate | 60 Hz native (Motion Rate 120 is interpolation); no VRR | DisplayDB; RTINGS |
+| Processor | Crystal Processor 4K | Samsung TU700D spec sheet |
+| HDR | HDR10, HDR10+, HLG; no Dolby Vision | RTINGS; FlatpanelsHD |
+| HDMI | 2 x HDMI 2.0 (CEC); HDMI 2 (eARC) | Spec sheet; DisplayDB |
+| ARC / eARC | eARC on HDMI 2 | Spec sheet |
+| USB | 1 x USB (5V / 0.5A) | Spec sheet; earlier label-side photo note |
+| Other ports | LAN (Ethernet), optical audio out, antenna/cable in | Spec sheet |
+| Network | Wi-Fi 802.11ac (2.4/5 GHz), Bluetooth 4.2, Ethernet | Spec sheet; DisplayDB |
+| Smart OS | Tizen 5.5 (2020 models) | DisplayDB; FlatpanelsHD |
+| Game Mode | Yes, incl. Auto Game Mode (ALLM) | RTINGS; GamesRadar+ |
+| Input lag | About 9.5 ms (GamesRadar+); RTINGS: very low in Game Mode, lowest for a PC when the input is labeled "PC" and Game Mode is on | GamesRadar+; RTINGS |
+| Chroma 4:4:4 | Yes, at all supported resolutions, which keeps PC text clear | RTINGS |
+| Input Signal Plus | Must be ON per HDMI port for 4K 50/60 RGB 4:4:4 or YCbCr 4:4:4; OFF allows only 4:2:0 at 4K 50/60 | 2020 Crystal UHD e-Manual (TU700D), p. 102 |
+| Audio | 20 W, 2 channel | Spec sheet; manual |
+| VESA | 200 x 200 | DisplayDB |
+| Dimensions / weight | 44.0 x 25.4 x 2.4 in body; 25.1 lb without stand | Samsung manual |
+
+* Privacy wipe checklist
+Do these in order, on the TV, with the remote. Default PIN is =0000= unless it was changed. Menu names can differ slightly by firmware; alternates are noted. Do not use the service menu.
+
+- [ ] Unplug any USB drive. Neither reset erases a USB stick (for example one used for TV recording); erase or format it on a computer if it holds personal files.
+- [ ] Note the current firmware version (Settings > Support > Software Update, or About This TV) for the record.
+- [ ] Sign out of / remove the Samsung account: Home > Samsung Account, or Settings > General > System Manager > Samsung Account > Sign Out / Remove Account. This removes the account from the TV only.
+- [ ] Sign out of streaming apps (Netflix, Prime Video, YouTube, etc.) on the TV, or delete downloaded apps.
+- [ ] Clear the Internet browser: open Internet > Settings icon > Web Browser Settings > General > Delete History (also delete cookies/browsing data if offered).
+- [ ] Turn off viewing-data collection: Home > Privacy Choices (2020 e-Manual), or Terms & Privacy in Settings. Untick Viewing Information Services (ACR) and Interest-Based Advertisements.
+- [ ] Forget Wi-Fi networks and remove paired Bluetooth devices (Settings > General > Network; Bluetooth device list).
+- [ ] Reset Smart Hub (accounts, linked service accounts, Smart Hub agreements, downloaded apps): Settings > Support > Self Diagnosis > Reset Smart Hub (on some sets Support > Device Care > Self Diagnosis). Enter PIN. Do this from live TV or an HDMI input, not inside an app.
+- [ ] Factory reset: Settings > General > Reset, PIN, confirm. Alternate on some firmware: Settings > Support > Self Diagnosis > Reset. Not available while an app such as Netflix is open. Do not unplug during the reset.
+- [ ] After the reboot, in first-time setup choose to skip the network / set up later, and skip the Samsung account. Samsung says the factory reset restores all settings /except the network settings/, so check Settings > General > Network afterwards and forget any saved network.
+- [ ] Verify: no Samsung account or profile shown, no app signed in, no saved Wi-Fi network, Privacy Choices consents off, browser history empty.
+- [ ] Leave the TV offline (no Wi-Fi, no Ethernet) so it works as a plain monitor. Optionally disconnect the antenna/cable.
+
+* Monitor setup (both computer options)
+- Connect the computer by HDMI to HDMI 1 or HDMI 2.
+- Turn on Input Signal Plus for that HDMI port (Settings > General > External Device Manager > Input Signal Plus), needed for 4K 50/60 4:4:4.
+- Rename the input to "PC": Source > highlight the HDMI input > Up > Edit > choose the PC device type/icon. RTINGS: lowest PC input lag needs the input labeled "PC" plus Game Mode.
+- Game Mode (External Device Manager > Game Mode Settings) cuts processing delay; optional for desktop use.
+- Set the TV picture size to "Fit to screen" / Just Scan if edges are cut off.
+- Hyprland scaling: a 50" 4K panel is about 89 ppi, so at desk distance scale 1.0 is usable and 1.25-1.5 is comfortable; at couch distance use 2.0 or more. At 1080p output the TV upscales, and scale 1.0 is typical. In Omarchy, set the scale in the display panel in the top bar, or in =~/.config/hypr/monitors.lua= (=hl.monitor({ output = "", mode = "preferred", position = "auto", scale = 1.5 })=).
+
+** Option A: spare ThinkPad X230
+- Outputs: VGA and Mini DisplayPort; no HDMI. Use a Mini DisplayPort to HDMI adapter or cable. The X230 DisplayPort supports dual-mode (DP++), so a passive adapter is normally enough for 1080p60; use an active adapter if there is no signal or flicker.
+- Resolution limit: Lenovo PSREF lists the maximum external resolution as 2560x1600@60Hz over DisplayPort, 1920x1200@60Hz over single-link DVI, and 2048x1536@75Hz over VGA. 4K (3840x2160) is above that, so plan on 1920x1080@60 (the TV upscales). 2560x1440@60 may work but is unverified on this TV.
+- VGA to HDMI converter is a fallback only (analog, lower quality).
+- OS: Omarchy officially ships an x86 ISO for Intel/AMD PCs, so Omarchy runs on an X230. George's current X230 runs Ubuntu 22.04; the T470s (st-pancras-station) runs Omarchy. Use a spare X230, not the daily driver, unless George decides otherwise.
+
+** Option B: Raspberry Pi 5
+- Connection: micro-HDMI to HDMI cable. The Pi 5 has dual 4Kp60 HDMI output, so it can drive the TV at 3840x2160@60.
+- Omarchy caveat: Omarchy does not officially support the Pi 5. Its ARM ISO lists the Raspberry Pi 4, DGX Spark, and RTX Spark laptops, and ARM support is on the edge channel only. A community report of 2026-12-02 on a Pi 5 8 GB got the edge aarch64 image to boot to the desktop through community UEFI firmware, but with no GPU driver and no HDMI audio; Device Tree mode did not boot. Older community guides (2025) used Manjaro ARM plus Omarchy dotfiles. Treat Omarchy on the Pi 5 as experimental.
+- hermes-pi (Raspberry Pi 5 Model B Rev 1.1, 8 GB, Debian 13) runs Hermes Agent, Withnail, and Ollama. Reusing it for this TV would displace that role unless George decides so.
+
+** Recommendation
+Use a spare X230 for a true Omarchy computer, accepting 1080p60 output upscaled by the TV. Choose the Pi 5 only if 4K60 output matters more than running official Omarchy, and then either accept experimental ARM Omarchy or run Raspberry Pi OS with Hyprland. Prefer a separate Pi 5 over hermes-pi.
+
+* Status
+- [2026-12-24 Thu] Label photographed and model identified (UN50TU700DF / UN50TU700D).
+- [2026-12-25 Fri] Node proposed. Wipe not started. Computer choice (spare X230 vs Pi 5) not decided.
+
+* Fleet
+Also listed in [[file:joji-hardware-inventory.org][joji-hardware-inventory.org]]. Related: [[file:X230AudioFixAndUpgradeNotes.org][X230AudioFixAndUpgradeNotes]], [[file:ThinkpadT470s.org][ThinkpadT470s]].
+
+* Sources
+- Samsung TU700D spec sheet: https://www.manualshelf.com/manual/samsung/un50tu700dfxza/spec-sheet-english.html
+- Samsung UN50TU700D user manual, specifications: https://www.manualslib.com/manual/3899868/Samsung-Un50tu700d.html?page=16
+- RTINGS Samsung TU7000 review (TU700D named as a variant): https://www.rtings.com/tv/reviews/samsung/tu7000
+- DisplayDB UN50TU7000: https://www.displaydb.com/tv/samsung-un50tu7000
+- 2020 Crystal UHD e-Manual, Input Signal Plus table: https://www.manualshelf.com/manual/samsung/un70tu700dfxza/e-manual-catalan-english/page-102.html
+- 2020 Crystal UHD e-Manual, Home screen Privacy Choices: https://www.manualshelf.com/manual/samsung/un70tu700dfxza/e-manual-catalan-english/page-186.html
+- Samsung US, How to reset your Samsung TV: https://www.samsung.com/us/support/answer/ANS10005248/
+- TVsFaq, TU7000 factory reset (network settings kept): https://www.tvsfaq.com/en/reset/samsung-tu7000
+- Samsung UK, clear Internet browser history: https://www.samsung.com/uk/support/tv-audio-video/how-do-i-clear-the-internet-browser-history-on-my-smart-tv/
+- Samsung Viewing Information Services guide: https://optoutof.com/tv/samsung/viewing-information/
+- Samsung US, change source device names: https://www.samsung.com/us/support/answer/ANS10005211/
+- GamesRadar+ TU7000 review (input lag about 9.5 ms): https://www.gamesradar.com/samsung-tu7000-review/
+- Lenovo ThinkPad X230 PSREF: https://psref.lenovo.com/syspool/Sys/PDF/withdrawnbook/ThinkPad_X230.pdf
+- Raspberry Pi 5 product brief: https://datasheets.raspberrypi.com/rpi5/raspberry-pi-5-product-brief.pdf
+- Omarchy getting started (ISO choices): https://github.com/omacom/omarchy/blob/v4.6.1/manual/02-getting-started.md
+- Omarchy on ARM computers, discussion #15702: https://github.com/omacom/omarchy/discussions/15702
+- Omarchy on a Raspberry Pi 5, Luke Morrison (2026-12-02): https://luke.gratis/projects/omarchy/rp5/
+- Omarchy monitors manual: https://omarchy.org/manual/monitors/
