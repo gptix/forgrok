@@ -4,7 +4,7 @@
 #+AUTHOR: George P. Taylor IX
 #+CATEGORY: 03-projects
 #+CREATED: [2026-10-26 Mon 18:10]
-#+LAST_MODIFIED: [2026-12-18 Fri 13:00]
+#+LAST_MODIFIED: [2026-12-25 Fri 14:30]
 #+TITLE: Tsuioku Librarian Bot Plan
 #+NODE-NAME: TsuiokuLibrarianBotPlan
 #+FILETAGS: :project:tsuioku:librarian:agents:grokbot:memory:
@@ -31,7 +31,7 @@ A dedicated bot that keeps George's standing instructions ("always", "never", "f
 - These figures are his own and have not been independently verified. The internals of his bot are not published.
 
 * Ideas adopted
-1. *Daily audit* (Roemmele's is weekly; George chose daily, including weekends, on 2026-10-26). Scan agent transcripts for standing instructions. Cite each one with its exact quote and its date and time (ET).
+1. *Daily audit* (Roemmele's is weekly; George chose daily, including weekends, on 2026-10-26). *Cadence since 2026-12-25:* a Friday full audit plus short daily checks (change-only; one line if nothing changed). Source: George's choice of Dec 25, 2026 (audit card). Scan agent transcripts for standing instructions. Cite each one with its exact quote and its date and time (ET).
 2. *Promote repeated rules.* A rule repeated across agents becomes one canonical node (08-skills or 01-core) via GenerateTsuiokuNodeText. Each agent then points to that node instead of keeping its own copy.
 3. *Rule-status ledger.* Track each rule's status in an org table (below), not in a PDF.
 4. *Gap finding.* Flag missing failure alerts, overlapping agents, and rules that one agent follows but the others should share.
@@ -109,7 +109,7 @@ Roemmele's article joins Paul Otlet's card index (from 1895) and the 2026 Librar
 * Plan
 1. Create the librarian bot with fine-grained GitHub access to the two Tsuioku repos only, read-only by default.
 2. Pilot it manually on a few agents. Fill the ledger and review it with George.
-3. Make it a daily routine (7:30 AM ET, every day) whose output is a draft 07-sessions summary node, ledger updates and public-versus-private flags, proposed in mode A.
+3. Make it a daily routine (7:30 AM ET, every day) (cadence since 2026-12-25: Friday full audit plus short daily checks; see item 1) whose output is a draft 07-sessions summary node, ledger updates and public-versus-private flags, proposed in mode A.
 4. Promote the top repeated rules into canonical nodes, one approved commit each.
 5. Revisit the cadence after the first weeks of daily runs (reminder set for 2026-11-02).
 
