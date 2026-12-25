@@ -35,3 +35,17 @@ Locked under GROK-SCHEMA v2.0. This node eliminates all future repetitive discus
 
 **Update Rule**  
 Any future hardware changes (RAM upgrade, SSD swap, firmware flash, new device, etc.) will be appended here with a new timestamped subheading. This node is now cross-linked from groki-index.org and all equipment-related scaffolding.
+
+** [2026-12-25 Fri] Samsung UN50TU700D 50" TV added
+New device: Samsung 50" Crystal UHD 4K TV, to be wiped of personal data and used only as a monitor for an Omarchy computer (spare ThinkPad X230 or Raspberry Pi 5).
+
+| Feature             | Samsung UN50TU700D (TV)                                                        |
+|---------------------+--------------------------------------------------------------------------------|
+| Model               | Samsung UN50TU700DF (Type No. UN50TU700D; Model Code UN50TU700DFXZA), 2020      |
+| Operating System    | Tizen 5.5 (to be left offline and used as a monitor)                           |
+| Display             | 50" VA, 3840×2160, 60 Hz, 2× HDMI 2.0 (HDMI 2 eARC)                             |
+| Serial              | serial in tsuioku-private                                                      |
+| Network Connection  | Wi-Fi 802.11ac / Ethernet (plan: none after wipe)                              |
+| Current Status      | Identified from rear label 2026-12-24; privacy wipe not started                |
+| Role                | Monitor for planned Omarchy computer                                           |
+| Detail Node         | [[id:52b96f4d-e0fe-4a28-995e-4bf2a2793fc7][SamsungUN50TU700DTv]]                                          |
