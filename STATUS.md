@@ -1,7 +1,7 @@
 
 # STATUS.md — Living Operational Snapshot
 
-**Last updated:** 2026-12-18
+**Last updated:** 2026-12-25
 **Maintainer:** George Taylor + Grok
 **Companion files:** BOOT.md, STRUCTURE.md, README.md, 01-core/memory/joji-grok-project-memory.org, 01-core/memory/voight-kampff-protocol.org, 08-skills/UpdateProjectStatus.org, 02-infrastructure/procedures/TsuiokuTwoMachineSync.org
 
@@ -45,6 +45,7 @@
 - 2026-12-16: Rosie the Receptionist demo nodes added under `03-projects/rosie-the-receptionist/` (`1a2a35b`, `05c577d`); the NewCo price list was updated (`a4a9f10`). Two more notes were committed to `00-inbox/` (`1ef2e5e`).
 - 2026-12-18: The telephony advice node was removed from `03-projects/tate-city-bakes/` and its mention dropped from BOOT.md (`26c25cf`, pushed 2026-12-18).
 - 2026-12-18: Filing batch from the Friday librarian audit: two notes removed from `00-inbox/`; the Ford Escape 2013 front-suspension parts node filed at `03-projects/ford-escape-2013/FordEscape2013FrontSuspensionParts.org`; `RosieTheReceptionistAgentBrief.org` services and prices synced with the updated price list; `TsuiokuLibrarianBotPlan` roster updated.
+- 2026-12-25: Friday librarian audit. No new commits on this repo since `9627052` (2026-12-18); `00-inbox/` is empty. `STRUCTURE.md` now lists `03-projects/ford-escape-2013/`, `03-projects/rosie-the-receptionist/` and `03-projects/tate-city-bakes/`. Audit cadence confirmed by George on the Dec 25, 2026 audit card: a Friday full audit plus short daily checks (change-only; one line if nothing changed).
 
 ---
 
@@ -110,7 +111,7 @@ Grok Bot team workflow skills (kept in the bots' own skill store, not in `08-ski
 ### Grok Bot team (since 2026-10-09)
 
 - Gregorio is the Grok Bot "CEO" and coordinates the team. Roster and general roles: `03-projects/tsuioku-librarian/TsuiokuLibrarianBotPlan.org`
-- Lisbet the Librarian runs a Friday full audit and, in current practice, a shorter change-check on other days (~7:30–7:45 AM ET), and files Tsuioku material after approval. Formal confirmation of that cadence is still open.
+- Lisbet the Librarian runs a Friday full audit and, in current practice, a shorter change-check on other days (~7:30–7:45 AM ET), and files Tsuioku material after approval. Confirmed by George on the Dec 25, 2026 audit card: a Friday full audit plus short daily checks (change-only; one line if nothing changed).
 - Team rules (2026-11-13 / 2026-11-16 / 2026-11-17): dated rules, direct-to-specialist routing, question numbering by source, the baseline draft-only / push-on-George's-say rule, and the `~/local-side/` path prefix. Canonical rule nodes are filed under `01-core/principles/` (DatedRulesNewestWins, DirectToSpecialistRouting, QuestionNumberingBySource, TeamBaselineRule, ProposedPathLocalSidePrefix, and others); DeadlineCheckQuietMessage is still unfiled (George said wait), and TR-2026-11-27-1 has no node yet (draft: StopAfterSameErrorTwiceAndHandoffLimit, 2026-12-11).
 - Rules for every agent: `01-core/principles/ApprovalBeforeCommit.org`, `01-core/principles/GitAuthorPerBot.org`
 - Private companion repo: `tsuioku-private` (separate; nothing from it is quoted or summarized here)
@@ -142,7 +143,7 @@ Grok Bot team workflow skills (kept in the bots' own skill store, not in `08-ski
 16. (closed 2026-11-27) The three `00-inbox/` drops were filed as summary nodes, with each unedited original moved out of `00-inbox/`.
 17. (closed 2026-11-27) `GenerateTsuiokuNodeText` and `forgrok-org-helpers.el` now follow the `~/local-side/` / `~/local-side-private/` path rule. The helper picks the repo from the prefix and stages a repo-relative path.
 18. (closed 2026-11-27) Video-series task list filed at `03-projects/TsuiokuPresentation/VideoSeriesTasks.org`. Hard rule in that node: the private companion repo never appears on screen; demos use a throwaway knowledge base.
-19. (roster updated 2026-12-18; cadence still open) `TsuiokuLibrarianBotPlan` roster now lists Myrtis, Emily, Fafnir, Alice, Velma, Basil, Connor, Coach Sales Desk and Front Desk Francine. Still open: record the Friday-full plus weekday-short audit cadence if George confirms it (D82).
+19. (closed 2026-12-25; roster updated 2026-12-18) `TsuiokuLibrarianBotPlan` roster now lists Myrtis, Emily, Fafnir, Alice, Velma, Basil, Connor, Coach Sales Desk and Front Desk Francine. Audit cadence confirmed by George on the Dec 25, 2026 audit card: a Friday full audit plus short daily checks (change-only; one line if nothing changed) (D82).
 20. (closed 2026-11-27) Librarian test-question set frozen at `00-meta/TsuiokuLibrarianTestQuestions.org` (22 questions, including TQ-22).
 
 ## 4. Recent Session Notes
@@ -278,7 +279,7 @@ Grok Bot team workflow skills (kept in the bots' own skill store, not in `08-ski
 
 - Push tonight’s T470s commits (`TsuiokuTwoMachineSync`, BOOT.md, STATUS.md)
 - On the X230 (and any clone that still predates 2026-10-29): re-sync to the rewritten `main` (fresh clone or hard reset to `github-side/main`; see open item 13) before any Tsuioku edit. A plain Magit pull (`F p`) on an old clone would merge the removed history back in
-- Update `TsuiokuLibrarianBotPlan` roster (open item 19)
+- (done 2026-12-18) Update `TsuiokuLibrarianBotPlan` roster; (done 2026-12-25) audit cadence confirmed (open item 19)
 - If the Emacs-Obsidian look is still wanted for the video series, revisit open item 11
 - Next V-K: STRUCTURE.md project list + README one-liner; do not invent a short V-K
 - Continue sequential Roemmele essays (009+), summaries and links only
